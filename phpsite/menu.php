@@ -6,7 +6,7 @@
 ?>
 <div id="navtoptitle"  class="toptitle">
    <span id="toptitle" class="toptitle">
-       <?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der Bulgarisch Kalender', 'Болгарский Календарь')?>
+       <?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der bulgarische Kalender', 'Болгарский Календарь')?>
    </span>
 <style>
    ul.vmenu {

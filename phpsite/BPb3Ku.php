@@ -75,7 +75,7 @@
 <div class="linkitem" style="position: relative;">
   <a href="http://strannik.bg/storage/tinybrowser/upload/BG_KALENDAR.pdf">
   <img class="titleimg" src="links/BG_KALENDAR-icon.png"/><br/>
-  <?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der Bulgarisch Kalender', 'Болгарский Календарь');?>
+  <?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der bulgarische Kalender', 'Болгарский Календарь');?>
   </a>
   <a class="cache" href="links/BG_KALENDAR.pdf"></a>
 </div>
@@ -99,7 +99,7 @@
 <div class="linkitem">
 <a href="https://www.alenmak.org/statii.php?id=53">
   <img class="titleimg"  src="links/dilyan.ivanov.rozeta.png"/><br/>
-  <?php tr('БЪЛГАРСКА ИСТОРИЯ - Древнобългарският календар', 'BULGARIAN HISTORY - The Ancient Bulgarian Calendar', 'BULGARISCHE GESCHICHTE - Der alte Bulgarische Kalender', 'ИСТОРИЯ БОЛГАРИИ - Древний болгарский календарь');?>
+  <?php tr('БЪЛГАРСКА ИСТОРИЯ - Древнобългарският календар', 'BULGARIAN HISTORY - The Ancient Bulgarian Calendar', 'BULGARISCHE GESCHICHTE - Der alte bulgarische Kalender', 'ИСТОРИЯ БОЛГАРИИ - Древний болгарский календарь');?>
 </a>
 </div>
 

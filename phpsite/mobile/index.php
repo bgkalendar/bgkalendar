@@ -83,7 +83,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
 <head>
    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
    <meta name="viewport" content="width=device-width, initial-scale=0.9"/>
-   <title><?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der Bulgarisch Kalender', 'Болгарский Календарь')?></title>
+   <title><?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der bulgarische Kalender', 'Болгарский Календарь')?></title>
    <link rel="stylesheet" type="text/css" href="../css/flags.css" /> 
    <link rel="stylesheet" type="text/css" href="../navigation.css" /> 
    <link rel="stylesheet" type="text/css" href="../bgkalendar.css" /> 
@@ -213,7 +213,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
     <area shape="poly" coords="12,0,148,138,148,74,74,0,12,0" href="https://github.com/bgkalendar/bgkalendar" alt="bgkalendar">
   </map>
 <!-- Fork Me On Github End -->
-<h1><span class="toptitle"><?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der Bulgarisch Kalender', 'Болгарский Календарь')?></span></h1>
+<h1><span class="toptitle"><?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der bulgarische Kalender', 'Болгарский Календарь')?></span></h1>
 <nav>
 <div class="toptitle"> 
 
@@ -429,7 +429,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
    <br/><br/>The site "Bulgarian Calendar", supports the initiative «Pro Bulgarian Style Cyrillic Font». 
    For more information, see <a href="../kupu%D0%BBu%D1%86a-en.html">here</a>.
 <?php elseif ($lang == 'de') : ?>
-   <br/><br/>Die Webseite "Der Bulgarischer Kalender", unterstützt die Initiative  «Für Bulgarisch Kyrillisch Schriftart». 
+   <br/><br/>Die Webseite "Der bulgarischer Kalender", unterstützt die Initiative  «Für Bulgarisch Kyrillisch Schriftart». 
    Weitere Informationen finden Sie <a href="../kupu%D0%BBu%D1%86a-de.html">hier</a>.
 <?php elseif ($lang == 'ru') : ?>
    <br/><br/>

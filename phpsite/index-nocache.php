@@ -4,7 +4,7 @@
    <meta charset="utf-8">
    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-   <title><?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der Bulgarisch Kalender', 'Болгарский Календарь')?></title>
+   <title><?php tr('Българският Календар', 'The Bulgarian Calendar', 'Der bulgarische Kalender', 'Болгарский Календарь')?></title>
    <link rel="stylesheet" type="text/css" href="css/flags.css" /> 
    <link rel="stylesheet" type="text/css" href="navigation.css" /> 
    <link rel="stylesheet" type="text/css" href="bgkalendar.css" /> 
@@ -1487,8 +1487,8 @@ $wday = bcmod($igr, 7);
    uber geschrieben historischen Daten (<a href="iztochnici.php?lang=de">Namensliste der bulgarischen Khane</a>) und Volks Legenden umgebaut war.
    Der unbestrittene Erfolg ist die officielle Anerkennung durch die UNESCO im 1976, die er als die vollkommenste in der Welt anerkannt.
    Der Ausgangspunkt der Chronologie ist Tag des Winters akzeptiert Solstice (21. Dezember) in 5505 Jahre vor Christus.
-   Diese Seite ist ein Computermodelanlauf von <a href="kalendar-de.php">des Bulgarischen Kalender</a> und seinen Vergleich mit modernen Gregorischen Kalender.
-   <br/><br/>Die Webseite "Der Bulgarischer Kalender", unterstützt die Initiative  «Für Bulgarisch Kyrillisch Schriftart». 
+   Diese Seite ist ein Computermodelanlauf von <a href="kalendar-de.php">des bulgarischen Kalender</a> und seinen Vergleich mit modernen Gregorischen Kalender.
+   <br/><br/>Die Webseite "Der bulgarischer Kalender", unterstützt die Initiative  «Für bulgarisch Kyrillisch Schriftart». 
    Weitere Informationen finden Sie <a href="kupu%D0%BBu%D1%86a-de.html">hier</a>.
 <?php elseif ($lang == 'ru') : ?>
    Древние болгары, жившие на территорий Балканского полуострова, пользовались собственным календарём, созданный их предками.  

@@ -79,7 +79,7 @@
 
     $mail->Subject = tri("Българският Календар: Поръчката за ".$count." календара на цена ".$price."лв. бе приета (цената за доставката не е включена)",
                      "The Bulgarian Calender: The order for ".$count." calendars on price ".$price."leva was accepted. (delivery price not included)",
-                     "Der Bulgarisch Kalender: Die Bestellung von ".$count." Kalendern zum Preis von ".$price." Lewa wurde angenommen (lieferpreis nicht inbegriffen)",
+                     "Der bulgarische Kalender: Die Bestellung von ".$count." Kalendern zum Preis von ".$price." Lewa wurde angenommen (lieferpreis nicht inbegriffen)",
                      "Болгарский Календарь: Принят заказ на ".$count." календарей на цене ".$price." левов (цена доставки не включена).");
 
 

@@ -38,7 +38,7 @@
 <font face="Times New Roman, Times, serif">
 <div class="main">
   <div class="brand">
-     <a href="https://bgkalendar.com"><img src="cid:logo"/><?php tri('Българският Календар', 'The Bulgarian Calendar', 'Der Bulgarisch Kalender', 'Болгарский Календарь')?></a>
+     <a href="https://bgkalendar.com"><img src="cid:logo"/><?php tri('Българският Календар', 'The Bulgarian Calendar', 'Der bulgarische Kalender', 'Болгарский Календарь')?></a>
      <br/><br/>
   </div>
   <div class="header">
@@ -116,7 +116,7 @@
 
   <br/><br/><br/>
   <div class="brand">
-     <a href="https://bgkalendar.com"><img src="cid:logo"/><?php tri('Българският Календар', 'The Bulgarian Calendar', 'Der Bulgarisch Kalender', 'Болгарский Календарь')?></a>
+     <a href="https://bgkalendar.com"><img src="cid:logo"/><?php tri('Българският Календар', 'The Bulgarian Calendar', 'Der bulgarische Kalender', 'Болгарский Календарь')?></a>
      <br/><br/>
   </div>
 </div>

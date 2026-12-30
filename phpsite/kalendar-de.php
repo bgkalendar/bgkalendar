@@ -9,7 +9,7 @@
    --> 
    <link rel="stylesheet" type="text/css" href="navigation.css" /> 
    <link rel="stylesheet" type="text/css" href="bgkalendar.css" /> 
-   <title>Der Bulgarisch Kalender</title>
+   <title>Der bulgarische Kalender</title>
    <style>
    @font-face {
      font-family: animals;

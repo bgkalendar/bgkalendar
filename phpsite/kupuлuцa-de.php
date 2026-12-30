@@ -90,7 +90,7 @@
 <?php include('navigation.php');?>
 <h3>Welcher kyrillisch Schriftart nennen wir typisch Bulgarisch</h3>
 
-Die Seite <a href="http://bgkalendar.com/?lang=de">"Der Bulgarisch Kalender"</a> unterstützt die Initiative für Verbreitung auf den typisch bulgarisch kyrillisch Schriftarten. 
+Die Seite <a href="http://bgkalendar.com/?lang=de">"Der bulgarische Kalender"</a> unterstützt die Initiative für Verbreitung auf den typisch bulgarisch kyrillisch Schriftarten. 
 <br/><br/> 
 Weitere Information bezüglich was bezeichnen wir bulgarisch Kyrilliza, finden Sie in der Seite der Initiative  
 <a href="http://cyrillic.bg/">"Zu Bulgarisch Kyrilliza"</a>
