@@ -29,7 +29,7 @@
 <?php include('navigation.php');?>
 
 <ul>
-  <li><a href="#imennik"><?php tr('Имменник на българските владетели', 'Namelist of Bulgarian Rullers', 'Namensliste der bulgarischen Rullers', 'Именник болгарских правителей');?></a></li>
+  <li><a href="#imennik"><?php tr('Имменник на българските владетели', 'Name List of Bulgarian Rulers', 'Namensliste der bulgarischen Herrscher', 'Именник болгарских правителей');?></a></li>
   <li><a href="#chatalarski"><?php tr('Чаталарски надпис', 'Chatalar Inscription', 'Tschatalarinschrift', 'Чаталарский надпись');?></a></li>
 </ul>
 

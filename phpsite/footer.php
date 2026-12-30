@@ -21,7 +21,7 @@
                  <?php 
                  tr('Именник на Българските Канове', 
                     'Name List of Bulgarian Khans', 
-                    'Namensliste der bulgarischen Khane', 
+                    'Namensliste der bulgarischen Herrscher', 
                     'Именник болгарских канов');
                  ?>
              </span>

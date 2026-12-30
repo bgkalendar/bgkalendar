@@ -1,13 +1,13 @@
 
 <?php require_once('includes.php'); ?><!DOCTYPE html>
 
-<h3><a name="imennik"></a><?php tr('Именник на българските владетели', 'Namelist of Bulgarian Rullers', 'Namensliste der bulgarischen Rullers', 'Именник болгарских правителей');?> </h3>
+<h3><a name="imennik"></a><?php tr('Именник на българските владетели', 'Name List of Bulgarian Rulers', 'Namensliste der bulgarischen Herrscher', 'Именник болгарских правителей');?> </h3>
 <?php if ($lang == 'bg') : ?>
-  Именникът на Българските владетели е кратък откъс описваш 
+  Именникът на Българските владетели е кратък откъс описващ 
   имената и годините на царуване на Български владетели. 
   Вмъкнат е в книгата &#xab;Елински и римски летописец&#xbb; 
   между първа и трета част без да е отделен от тях.
-  Известни са три преписа които съдържат именника 
+  Известни са три преписа, които съдържат именника 
   - Уваров, Погодинов и Московски, между които има 
   известна разлика в транскрипцията на имената. 
   <br/><br/>
@@ -15,14 +15,14 @@
   на владетелите изразени с древните им български имена, именникът е станал 
   основа за множество изследвания върху календара на древните българи.
 <?php elseif ($lang == 'en') : ?>
-  The Namelist of Bulgarian Rulers is a brief excerpt describing 
-  the names and years of the reign of the Bulgarian rulers. 
+  The Name List of Bulgarian Rulers is a brief excerpt describing 
+  the names of the Bulgarian rulers and the years (and months) of their reigns.
   Inserted in the book &#xab;Hellenistic and Roman chronicler&#xbb;
   between the first and third part without being separated from them. 
-  There are three transcripts that contain the namelist.
-  They are referred as Uvarov, Pogodinov and Moscow, Uvarov.
-  There are small differences in transcription of names between 
-  the 3 of them. 
+
+  Three manuscript copies of the list are known: the Uvarov, Pogodinov, 
+  and Moscow copies. 
+  They differ slightly in the transcription of personal names.
 
   <br/><br/>
   Because it contains the years (and months) to the accession 
@@ -208,14 +208,14 @@ Die Übersetzung ist noch nicht fertig. Um diesen Absatz zu übersetzen, wenden 
 Таблица за преобразуване на числови стойности изразени с кирилски букви към 
 съвременен запис на числата с арабски цифри.
 <?php elseif ($lang == 'en') : ?>
-Table for conversoin from number values represented as cyrillic letters 
+Table for conversion from number values represented as cyrillic letters 
 to modern representation of the numbers with arabic digits.
 <?php elseif ($lang == 'de') : ?>
-Tabelle zum Konvertieren numerischer Werte in kyrillischen Buchstaben in
-Eine zeitgenössische Zahlenaufzeichnung mit arabischen Ziffern.
+Tabelle zur Umwandlung von Zahlenwerten, die durch kyrillische Buchstaben dargestellt werden, 
+in die moderne Schreibweise mit arabischen Ziffern.
 <?php elseif ($lang == 'ru') : ?>
 Таблица для преобразования численных значений, выраженных в кириллических буквах, в
-Современный запись чисел с арабскими цифрами.
+современную запись чисел с арабскими цифрами.
 <?php endif ?>
 
 
@@ -423,18 +423,18 @@ Eine zeitgenössische Zahlenaufzeichnung mit arabischen Ziffern.
              Стотици милиони - заграждане в кръгче от кръстчета. <br/>
            <?php elseif ($lang == 'en') : ?>
              Tenths of thousands had been represented as the corresponding 
-             letter for units surrounded in a cyrcle. 
+             letter for units surrounded in a circle. 
              For example a surrounded in a cyrcle means 10 000.<br/>
              Hundreds of thousands - corresponding letter surrounded with a dashed cyrcle.<br/>
              Millions - corresponding letter surrounded in a cyrcle with wave lines.<br/> 
              Hundreds of millions - corresponding letter surrounded in a cyrcle of crosses. <br/>
            <?php elseif ($lang == 'de') : ?>
-             Zehntausende haben sich mit dem Beifügen des entsprechenden Ausdrucks geäußert Einheitsbuchstabe mit einem Kreis. <br/>
+             Zehntausender wurden dargestellt, indem der entsprechende Einerbuchstabe mit einem Kreis umgeben wurde.<br/>
              Hunderttausende - umgeben von einem gepunkteten Kreis. <br/>
              Millionen - im Kreis der Wellen. <br/>
              Hunderte von Millionen - Einfriedung in einem Kreis von Kreuzen. <br/>
            <?php elseif ($lang == 'ru') : ?>
-             Десятки тысяч выразились, приложив соответствующий единичное письмо с кругом. Например а, вложенноев вокруг равно 10000. <br/>
+             Десятки тысяч обозначались соответствующей буквой единиц, заключённой в кружок. Например а, вложенноев вокруг равно 10000. <br/>
              Сотни тысяч - заключены в пунктирный круг. <br/>
              Миллионы - кружатся в круге волн. <br/>
              Сотни миллионов - вложение в круг крестов. <br/>

@@ -87,7 +87,7 @@
 
 </style>
 <ul id="navmenu" class="menu">
-  <li><a sub-menu="sm-intro"   href="#"><?php tr('Начало', 'Home', 'Grundseite', 'Главная страница');?></a></li>
+  <li><a sub-menu="sm-intro"   href="#"><?php tr('Начало', 'Home', 'Startseite', 'Главная страница');?></a></li>
   <li><a sub-menu="sm-info"    href="#"><?php tr('Информация', 'Information', 'Auskunft', 'Информация');?></a></li>
   <li><a sub-menu="sm-dev"     href="#"><?php tr('За разработчици', 'For Developers', 'Für Entwickler', 'Разработчикам');?></a></li>
   <!-- <li><a sub-menu="sm-forum"   href="<?php echo $DIR_PREFIX;?>forum?lang=<?php echo tr('bg', 'en', 'de', 'ru');?>"><?php tr('Дискусии', 'Forum', 'Diskussionen', 'Форум');?></a></li> -->
@@ -106,13 +106,13 @@
   </li>
   <li>
       <a href="<?php echo $DIR_PREFIX;?>index.php?lang=<?php echo tr('bg', 'en', 'de', 'ru');?>#cyrcle-bgkalendar">
-        <?php tr('Кръгов календар', 'Cyrcle calendar', 'Cyrcle Kalender', 'Круговой календарь')?>
+        <?php tr('Кръгов календар', 'Circular calendar', 'Cyrcle Kalender', 'Круговой календарь')?>
       </a>
   </li>
 </ul>
 <ul class="vmenu" id="sm-info">
   <li>
-      <a class="header"><?php tr('Информация', 'Information', 'Auskunft', 'Информация')?>
+      <a class="header"><?php tr('Информация', 'Information', 'Informationen', 'Информация')?>
       </a>
   </li>
   <li>
@@ -154,12 +154,12 @@
 </ul>
 <ul class="vmenu" id="sm-other">
   <li>
-      <a class="header"><?php tr('Други', 'Other', 'Anderen Themen', 'Другое')?>
+      <a class="header"><?php tr('Други', 'Other', 'Sonstiges', 'Другое')?>
       </a>
   </li>
   <li>
       <a href="<?php echo $DIR_PREFIX;?>kupuлuцa-<?php tr('bg', 'en', 'de', 'ru');?>.php?lang=<?php tr('bg', 'en', 'de', 'ru');?>">
-        <?php tr('За българската кирилица', 'About the Bulgarian cyrillic', 'Über das Bulgarische Kyrillisch', 'О болгарской кириллице')?>
+        <?php tr('За българската кирилица', 'About the Bulgarian cyrillic', 'Über die bulgarische Kyrilliza', 'О болгарской кириллице')?>
       </a>
   </li>
   <li>
@@ -195,7 +195,7 @@
 </ul>
 <ul class="vmenu" id="sm-contact">
   <li>
-      <a class="header"><?php tr('За нас', 'About us', 'Fur wir', 'О нас')?>
+      <a class="header"><?php tr('За нас', 'About us', 'Über uns', 'О нас')?>
       </a>
   </li>
   <li>

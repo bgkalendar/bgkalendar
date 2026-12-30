@@ -138,13 +138,13 @@
     За повече информация, моля <a href="https://kitkazdravets.bg/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%8F%D1%82-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80/">Вижте Тук</a>.
     <br/>
   <?php elseif ($lang == 'en') : ?>
-    With the cooperation of <a href="https://kitkazdravets.bg">Kitka Zdravets Foundation</a>, we are searching for volunteers to further enhance the Project Bulgarian Calendar.
+    With the cooperation of <a href="https://kitkazdravets.bg">Kitka Zdravets Foundation</a>, we are looking for volunteers to help further develop the Bulgarian Calendar project..
     For more information, please <a href="https://kitkazdravets.bg/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%8F%D1%82-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80/">see here</a>.
   <?php elseif ($lang == 'de') : ?>
     In Zusammenarbeit mit der <a href="https://kitkazdravets.bg">Kitka Zdravets Foundation</a> suchen wir Freiwillige, um den bulgarischen Kalender weiter zu verbessern.
     Weitere Informationen <a href="https://kitkazdravets.bg/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%8F%D1%82-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80/">finden Sie hier</a>.
   <?php elseif ($lang == 'ru') : ?>
-    В сотрудничестве с <a href="https://kitkazdravets.bg">Фондом Китки Здравец</a>, мы ищем добровольцев для дальнейшего совершенствования проекта «Болгарский календарь».
+    В сотрудничестве с <a href="https://kitkazdravets.bg">фондом «Китка Здравец»</a> мы ищем добровольцев для дальнейшего развития проекта «Болгарский календарь».
     Для получения дополнительной информации, пожалуйста, <a href="https://kitkazdravets.bg/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%8F%D1%82-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80">смотрите здесь</a>.
   <?php endif ?>
 </div>
@@ -207,9 +207,9 @@
            secs = "0" + secs;
          }
          if (span != null) {
-           span.innerHTML = "<?php tr('Оставащо време до новогодишният ден по Дреният Български Календар:', 'Remaining time until New Year\'s Day according to the Old Bulgarian Calendar', 
+           span.innerHTML = "<?php tr('Оставащо време до новогодишния ден по Дрения Български Календар:', 'Remaining time until New Year\'s Day according to the Old Bulgarian Calendar', 
                                       'Verbleibende Zeit bis Neujahr nach dem alten bulgarischen Kalender', 'Оставшееся время до Нового года по староболгарскому календарю'); ?> <br/>" 
-              + ( days    > 0 ?  days    + " <?php tr('дена', 'days', 'Tage', 'дня'); ?> "         : "")
+              + ( days    > 0 ?  days    + " <?php tr('дни', 'days', 'Tage', 'дня'); ?> "         : "")
               + ( hours   > 0 ?  hours   + " <?php tr('часа', 'hours', 'Stunden', 'часов'); ?> "   : "") 
               + ( minutes > 0 ?  minutes + " <?php tr('минути и', 'minutes and', 'Minuten und', 'минут и');?> " : "")
               + secs    + " <?php tr('секунди', 'seconds', 'Sekunden', 'секунд');?>";
@@ -236,7 +236,7 @@
 </a>
 <center>
 <div class="calendartypetitle">
-   <?php tr('Древен Български Календар', 'Ancient Bulgarian Calendar', 'Der uralt Bulgarish Kalender', 'Древний Болгарский Календарь'); ?>
+   <?php tr('Древен Български Календар', 'Ancient Bulgarian Calendar', 'Der alte bulgarische Kalender', 'Древний Болгарский Календарь'); ?>
 </div>
 </center>
 <div>
@@ -386,16 +386,16 @@
 <table border="0" style="margin: 10px; border: 10px;">
    <tr>
        <td class="calendartable yearperiod" rowspan="2">
-        <div class="calendarvertical yearperiod"><?php tr('Първо Полугодие', 'First half of the year', 'Erste Halbjahr', 'Первое Полугодие');?></div>
+        <div class="calendarvertical yearperiod"><?php tr('Първо Полугодие', 'First half of the year', 'Erstes Halbjahr', 'Первое Полугодие');?></div>
        </td>
        <td class="calendartable yearperiod">
-        <div class="calendarvertical yearperiod"><?php tr('Първо Тримесечие', 'First Quarter', 'Erste Vierteljah', 'Первая Четверть');?></div>
+        <div class="calendarvertical yearperiod"><?php tr('Първо Тримесечие', 'First Quarter', 'Erstes Quartal', 'Первая Четверть');?></div>
        </td>
        <td>
            <div class="month">
            <table class="calendartable">
            <tr class="calendartable">
-               <td class="calendartable" colspan="7" style="text-align: center;"><?php tr('Месец Първи', 'First Month', 'Ersten Monat', 'Первый Месяц');?></td>
+               <td class="calendartable" colspan="7" style="text-align: center;"><?php tr('Месец Първи', 'First Month', 'Erster Monat', 'Первый Месяц');?></td>
            </tr>
            <tr class="calendartable">
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">1<sup><?php tr('-ви','-st','-te','-ый');?></sup></div></td>
@@ -1484,7 +1484,7 @@ $wday = bcmod($igr, 7);
    For more information, see <a href="kupu%D0%BBu%D1%86a-en.html">here</a>.
 <?php elseif ($lang == 'de') : ?>
    Das alte Bulgaren, die in bulgarisch Land gelebt hat, erstellt einen eigenen Kalender. Der bulgarische Kalender. 
-   uber geschrieben historischen Daten (<a href="iztochnici.php?lang=de">Namensliste der bulgarischen Khane</a>) und Volks Legenden umgebaut war.
+   uber geschrieben historischen Daten (<a href="iztochnici.php?lang=de">Namensliste der bulgarischen Herrscher</a>) und Volks Legenden umgebaut war.
    Der unbestrittene Erfolg ist die officielle Anerkennung durch die UNESCO im 1976, die er als die vollkommenste in der Welt anerkannt.
    Der Ausgangspunkt der Chronologie ist Tag des Winters akzeptiert Solstice (21. Dezember) in 5505 Jahre vor Christus.
    Diese Seite ist ein Computermodelanlauf von <a href="kalendar-de.php">des bulgarischen Kalender</a> und seinen Vergleich mit modernen Gregorischen Kalender.

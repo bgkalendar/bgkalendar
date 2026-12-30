@@ -6,7 +6,7 @@
    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
    <link rel="stylesheet" type="text/css" href="navigation.css" /> 
    <link rel="stylesheet" type="text/css" href="bgkalendar.css" /> 
-   <title>Namelist of Bulgarian Rullers</title>
+   <title>Name List of Bulgarian Rulers</title>
    <style>
    @font-face {
      font-family: izhitsa;
@@ -27,7 +27,7 @@
 </head>
 <body class="calendarbody">
 <?php include('navigation.php');?>
-<h3>Namelist of Bulgarian Rullers</h3>
+<h3>Name List of Bulgarian Rulers</h3>
 The Namelist of Bulgarian Rulers is a brief excerpt describing 
 the names and years of the reign of the Bulgarian rulers. 
 Inserted in the book &#xab;Hellenistic and Roman chronicler&#xbb;

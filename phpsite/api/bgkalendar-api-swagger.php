@@ -61,7 +61,7 @@ $fullurl = $protocol . "://" . $server . $port . $uri;
                 "tags": ["bulgarian"],
                 "summary": "<?php tr('Вземане на текущата дата по Древния Български Календар, изчисляване на съответните периоди и превръщането на датата в дата от Григорианския календар', 
                                      'Get current date in Ancient Bulgarian Calendar and convert it to the MOdern Gregorian Calendar', 
-                                     'Nehmen Sie das aktuelle Datum im antiken bulgarischen Kalender, berechnen Sie die relevanten Zeiträume und verwandeln Sie das Datum in ein Datum aus dem Gregorianischen Kalender', 
+                                     'Nehmen Sie das aktuelle Datum im alten bulgarischen Kalender, berechnen Sie die relevanten Zeiträume und verwandeln Sie das Datum in ein Datum aus dem Gregorianischen Kalender', 
                                      'Возьмите текущую дату в древнеболгарском календаре, вычислите соответствующие периоды и превратите дату в дату из григорианского календаря');?>",
                 "description": "<?php tr('Вземане на текущата дата по Древния Български Календар.', 
                                          'Get current date of today in the Ancient Bulgarian Calendar.', 

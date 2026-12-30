@@ -122,13 +122,14 @@ if (file_exists(__DIR__.'/internal/fxrates-a.php')) {
 
 
 <?php if ($lang == 'bg') : ?>
-Благодарим за вашата пожертвователност. Направеното дарение, ще ни помогне да насочим повече усилия в изследване и популяризиране на Древният Български Календар.
+Благодарим ви за щедростта! Вашето дарение ще ни помогне да отделим повече средства и усилия за изследването и популяризирането на Древния български календар.
 <?php elseif ($lang == 'en') : ?>
-Thank you for your generosity. Your donation will help us to spend more effort in research and popularization of the Ancient Bulgarian Calendar.
+Thank you for your generosity.  Your donation will help us devote more resources to researching and promoting the Ancient Bulgarian Calendar.
 <?php elseif ($lang == 'de') : ?>
 Vielen Dank für Ihre Großzügigkeit. Ihre Spende wird uns helfen, mehr Anstrengungen in der Forschung und Popularisierung des alten bulgarischen Kalenders zu investieren.
 <?php elseif ($lang == 'ru') : ?>
-Спасибо за вашу щедрость. Ваше пожертвование поможет нам потратить больше усилий на исследования и популяризацию древнего болгарского календаря.
+Спасибо за вашу щедрость. 
+Ваше пожертвование поможет нам уделять больше внимания исследованию и популяризации древнеболгарского календаря.
 <?php endif ?>
 <br/><br/>
 

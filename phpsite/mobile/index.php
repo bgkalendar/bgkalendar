@@ -409,7 +409,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
    comparison with the modern Gregorian calendar.
 <?php elseif ($lang == 'de') : ?>
    Das alte Bulgaren, die in bulgarisch Land gelebt hat, erstellt einen eigenen Kalender. Der bulgarische Kalender. 
-   uber geschrieben historischen Daten (<a href="../imennik.html">Namensliste der bulgarischen Khane</a>) und Volks Legenden umgebaut war.
+   uber geschrieben historischen Daten (<a href="../imennik.html">Namensliste der bulgarischen Herrscher</a>) und Volks Legenden umgebaut war.
    Der unbestrittene Erfolg ist die officielle Anerkennung durch die UNESCO, die er als die vollkommenste in der Welt anerkannt.
    Der Ausgangspunkt der Chronologie ist Tag des Winters akzeptiert Solstice (21. Dezember) in 5505 Jahre vor Christus.
    Diese Seite ist ein Computermodelanlauf von <a href="../kalendar.html">des Bulgarischen Kalender</a> und seinen Vergleich mit modernen Gregorischen Kalender.
@@ -741,7 +741,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
                  <?php 
                  tr('Именник на Българските Канове', 
                     'Name List of Bulgarian Khans', 
-                    'Namensliste der bulgarischen Khane', 
+                    'Namensliste der bulgarischen Herrscher', 
                     'Именник болгарских канов');
                  ?>
              </span>

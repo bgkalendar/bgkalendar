@@ -138,7 +138,7 @@ if (file_exists(__DIR__.'/internal/fxrates-a.php')) {
 
 
 <div style="float: left; margin-left: 1em; margin-right: 5em; margin-bottom: 5em;">
-  <h3><?php tr('Направете дарение чрез ПейПал', 'Make a donation via PayPal', 'Etwas spenden (PayPal)', 'Сделайте пожертвование через ПейПаль');?></h3>
+  <h3><?php tr('Направете дарение чрез ПейПал', 'Make a donation via PayPal', 'Mit PayPal spenden', 'Сделайте пожертвование через ПейПаль');?></h3>
   <!-- PayPal Start -->
   <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
     <input type="hidden" name="cmd" value="_s-xclick" />
@@ -185,7 +185,7 @@ if (file_exists(__DIR__.'/internal/fxrates-a.php')) {
   <!--
   <tr><td>1 <?php tr('биткойн', 'bitcoin', 'bitcoin', 'биткойн');?> (BTC) = </td>
   <td class="btc"><?php echo $btcbgn==''?'<font color="red">неизвестно колко</font> ':$btcbgn;?></td>
-  <td align="right"> <?php tr('български лева', 'Bulgarian Levs', 'Bulgarische Lev', 'Болгарские Лева');?></td><td> (BGN)</td></tr>
+  <td align="right"> <?php tr('български лева', 'Bulgarian leva', 'Bulgarische Lewa', 'Болгарские Лева');?></td><td> (BGN)</td></tr>
   -->
 
   <tr><td>1 <?php tr('биткойн', 'bitcoin', 'bitcoin', 'биткойн');?> (BTC) = </td>
@@ -194,15 +194,15 @@ if (file_exists(__DIR__.'/internal/fxrates-a.php')) {
 
   <tr><td>1 <?php tr('биткойн', 'bitcoin', 'bitcoin', 'биткойн');?> (BTC) = </td>
   <td class="btc"><?php echo $btcusd==''?'<font color="red">неизвестно колко</font> ':$btcusd;?></td>
-  <td align="right"> <?php tr('щатски долара', 'US Dollars', 'US Dollars', 'США Долларов');?></td><td>  (USD)</td></tr>
+  <td align="right"> <?php tr('щатски долара', 'US Dollars', 'US Dollars', 'долларов США');?></td><td>  (USD)</td></tr>
 
   <tr><td>1 <?php tr('биткойн', 'bitcoin', 'bitcoin', 'биткойн');?> (BTC) = </td>
   <td class="btc"><?php echo $btccad==''?'<font color="red">неизвестно колко</font> ':$btccad;?></td>
-  <td align="right"> <?php tr('канадски долара', 'Canadian Dollars', 'Kanadisch Dollars', 'Канадских Долларов');?></td><td> (CAD)</td></tr>
+  <td align="right"> <?php tr('канадски долара', 'Canadian Dollars', 'Kanadische Dollar', 'Канадских Долларов');?></td><td> (CAD)</td></tr>
 
   <tr><td>1 <?php tr('биткойн', 'bitcoin', 'bitcoin', 'биткойн');?> (BTC) = </td>
   <td class="btc"><?php echo $btcgbp==''?'<font color="red">неизвестно колко</font> ':$btcgbp;?></td>
-  <td align="right"> <?php tr('британски паунда', 'British Pounds', 'Britisch Pounds', 'Британских Паунда');?></td><td> (GBP)</td></tr>
+  <td align="right"> <?php tr('британски паунда', 'British Pounds', 'Britische Pfund', 'Британских Паунда');?></td><td> (GBP)</td></tr>
 
   <tr><td>1 <?php tr('биткойн', 'bitcoin', 'bitcoin', 'биткойн');?> (BTC) = </td>
   <td class="btc"><?php echo $btcrub==''?'<font color="red">неизвестно колко</font> ':$btcrub;?></td>
