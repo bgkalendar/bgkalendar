@@ -400,25 +400,25 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
    Тази страница представлява опит за компютърен модел на <a href="../kalendar.html">древният български календар</a> 
    и сравнението му със съвременния григориански календар.
 <?php elseif ($lang == 'en') : ?>
-   Ancient Bulgarians, who lived on Bulgarian land, created their own callendar system. The Bulgarian Callendar has been 
-   reconstrucuted basedon on writen historical artefacts (<a href="../imennik.html">Namelist of Bulgarian Rulers</a>), 
+   Ancient Bulgarians, who lived on Bulgarian land, created their own calendar system. The Bulgarian Callendar has been 
+   reconstructed based on written historical artefacts (<a href="../imennik.html">Namelist of Bulgarian Rulers</a>), 
    Bulgarian national folklore and legends. Undisputed success is the official recognition from UNESCO, that this is 
-   the most perfect and correct Callendar system known to the world. The start of this calendar system lays on the 
+   the most perfect and correct Callendar system known to the world. The start of this calendar system is based on the 
    winter solstice (21-st of December) 5505 years before Christ.<br/>
    This page is an attempt for a computer model of <a href="../kalendar-en.html">the ancient Bulgarian calendar</a> and its 
    comparison with the modern Gregorian calendar.
 <?php elseif ($lang == 'de') : ?>
-   Das alte Bulgaren, die in bulgarisch Land gelebt hat, erstellt einen eigenen Kalender. Der bulgarische Kalender. 
+   Die alten Bulgaren, die auf dem Gebiet des heutigen Bulgariens lebten, entwickelten einen eigenen Kalender.
    uber geschrieben historischen Daten (<a href="../imennik.html">Namensliste der bulgarischen Herrscher</a>) und Volks Legenden umgebaut war.
    Der unbestrittene Erfolg ist die officielle Anerkennung durch die UNESCO, die er als die vollkommenste in der Welt anerkannt.
    Der Ausgangspunkt der Chronologie ist Tag des Winters akzeptiert Solstice (21. Dezember) in 5505 Jahre vor Christus.
    Diese Seite ist ein Computermodelanlauf von <a href="../kalendar.html">des Bulgarischen Kalender</a> und seinen Vergleich mit modernen Gregorischen Kalender.
 <?php elseif ($lang == 'ru') : ?>
 
-   Древние болгары, жившие на территорий Балканского полуострова, пользовались собственным календарём, созданный их предками.
+   Древние болгары, жившие на территорий Балканского полуострова, пользовались собственным календарём, созданным их предками.
    Мы восстановили здесь календарь на основании письменных исторических источников как (<a href="../imennik.html">Именник Болгарских Канов</a>), легенд и современных исследований. Он признан ЮНЕСКО и считается одним из самых совершенных.
 Отправной точкой в летоисчислении принимается день зимнего солнцестояния (21 декабря) 5505 года до нашей эры.
-   Наш сайт дает представлление о <a href="../kalendar.html">древнем болгарском календаре</a> в удобном для пользователей виде, а также предоставляет возможность сравнить его с современным Григорианским календарём.
+   Наш сайт дает представление о <a href="../kalendar.html">древнем болгарском календаре</a> в удобном для пользователей виде, а также предоставляет возможность сравнить его с современным Григорианским календарём.
 <?php endif ?>
 <br/>
 
@@ -440,7 +440,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
 
 <a name="changeddatebg"/>
 <div class="calendartypetitle">
-   <?php tr('Древен Български Календар', 'Ancient Bulgarian Calendar', 'Der uralt Bulgarish Kalender', 'Древний Болгарский Календарь'); ?>
+   <?php tr('Древен Български Календар', 'Ancient Bulgarian Calendar', 'Der alte bulgarische Kalender', 'Древний Болгарский Календарь'); ?>
 </div>
 <br/>
 <nobr><?php tr('Ден',   'Day',   'Tag',   'День');   echo ": "; echo $daybgformatted;?>,</nobr> 
@@ -515,7 +515,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
                 echo seqPrefix($periodsbg[2]->getNumber()+1, 'fnnm'); 
                 tr(' от началото на Четиригодие', 
                    ' from the beginning of four year period', 
-                   ' von dem Anfang als vier Jahre lange Abschnitt', 
+                   ' seit Beginn des Vierjahreszeitraums', 
                    ' с начала четырёхлетнего периода');
                 ?>
                 <br/>
@@ -524,7 +524,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
                 echo seqPrefix($yearbginstaryear, 'fnnm'); 
                 tr(' от началото на 60 годишния Звезден Ден', 
                    ' from the beginning of the 60 year long Star Day', 
-                   ' von dem Anfang als 60 Jahre lange Sternwoche', 
+                   ' seit Beginn des 60-jährigen Sterntages', 
                    ' с начала очередного 60-летнего Звездного Дня');
                 ?>
            </td>
@@ -581,7 +581,7 @@ $nextBgMonthWeekStartGr = bcmod(bcsub($nextBgMonthStart, $diffBgGr), 7);
 
 <a name="changeddategr"/>
 <div class="calendartypetitle">
-   <?php tr('Съвременен Григориански Календар', 'Modern Gregorian Calendar', 'Modernen Gregorischen Kalender', 'Современный Григорианский Календарь');?>
+   <?php tr('Съвременен Григориански Календар', 'Modern Gregorian Calendar', 'Der moderne gregorianische Kalender', 'Современный Григорианский Календарь');?>
 </div>
 <div>
 <nobr><?php tr('Ден', 'Day', 'Tag', 'День');?>: <?php echo formatMinimumDigits($daygr, 2);?>,</nobr>

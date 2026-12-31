@@ -17,13 +17,13 @@
 <?php elseif ($lang == 'en') : ?>
   The Name List of Bulgarian Rulers is a brief excerpt describing 
   the names of the Bulgarian rulers and the years (and months) of their reigns.
-  Inserted in the book &#xab;Hellenistic and Roman chronicler&#xbb;
-  between the first and third part without being separated from them. 
+
+  It is included in the work &#xab;Hellenistic and Roman Chronicle&#xbb;, 
+  between its first and third sections, without being separated from the surrounding text.
 
   Three manuscript copies of the list are known: the Uvarov, Pogodinov, 
   and Moscow copies. 
   They differ slightly in the transcription of personal names.
-
   <br/><br/>
   Because it contains the years (and months) to the accession 
   of rulers and expresses their names with the ancient Bulgarian, 
@@ -41,7 +41,7 @@ Die Übersetzung ist noch nicht fertig. Um diesen Absatz zu übersetzen, wenden 
 <table>
    <tr>
       <td colspan="2">
-          <?php tr('Уваров препис от 15<sup>-ти</sup> век', 'Uvarov transcript from 15<sup>-th</sup> Century', 'Uwarow-Transkript aus dem 15. Jahrhundert', 'Уваров препись 15<sup>-ого</sup> века');?>
+          <?php tr('Уваров препис от 15<sup>-ти</sup> век', 'Uvarov transcript from 15<sup>-th</sup> Century', 'Uwarow-Transkript aus dem 15. Jahrhundert', 'Уваровский список 15<sup>-ого</sup> века');?>
       </td>
    </tr>
    <tr>
@@ -97,8 +97,8 @@ Die Übersetzung ist noch nicht fertig. Um diesen Absatz zu übersetzen, wenden 
           <a href="images/uvarov.jpg">
           <img width="400" src="images/uvarov.jpg" />
           </a><br/>
-          <?php tr('Оригинал', 'Original', 'Original', 'Оригиналь');?><br/>
-          <?php tr('Уваровского собрания № 10, лист 69, оборот 70.', "Uvarov's transcript № 10, sheet 69, turnover 70.", 'Uwarow Collection No. 10, Blatt 69, Umsatz 70.', 'Уваровского собрания № 10, лист 69, оборот 70.');?>
+          <?php tr('Оригинал', 'Original', 'Original', 'Оригинал');?><br/>
+          <?php tr('Уваровского собрания № 10, лист 69, оборот 70.', " Uvarov Collection, № 10, folio 69, verso-70.", 'Uwarow Collection No. 10, Blatt 69, Umsatz 70.', 'Уваровского собрания № 10, лист 69, оборот 70.');?>
       </td>
    </tr>
    <tr>
@@ -195,7 +195,7 @@ Die Übersetzung ist noch nicht fertig. Um diesen Absatz zu übersetzen, wenden 
           <img width="400" src="images/moskovski.jpg" />
           </a><br/>
           <?php tr('Оригинал', 'Original', 'Original', 'Оригиналь');?> <br/>
-          <?php tr('Съхранява се в Московската синодална библиотека под № 280, лист 68а-69.', 'It is kept in the synodal library in Moscow as № 280, sheet 68a-69.', 'Es wird in der Moskauer Synoidalbibliothek unter Nr. 280, Blatt 68 a-69 aufbewahrt.', 'Хранится в Московской синоидальной библиотеке no 280, лист 68 а-69.'); ?>
+          <?php tr('Съхранява се в Московската синодална библиотека под № 280, лист 68а-69.', 'It is kept in the synodal library in Moscow as № 280, sheet 68a-69.', 'Es wird in der Moskauer Synoidalbibliothek unter Nr. 280, Blatt 68 a-69 aufbewahrt.', 'Хранится в Московской синодальной библиотеке, № 280, листы 68а-69.'); ?>
       </td>
    </tr>
 </table>
@@ -221,17 +221,17 @@ in die moderne Schreibweise mit arabischen Ziffern.
 
 <table class="calendartable">
    <tr class="calendartable">
-      <td class="calendartable" style="text-align: center; font-weight: bold;" colspan="4"><?php tr('единици', 'units', 'Einheiten', 'единиц'); ?> </td>
+      <td class="calendartable" style="text-align: center; font-weight: bold;" colspan="4"><?php tr('единици', 'units', 'Einer', 'единицы'); ?> </td>
       <td rowspan="11"> &nbsp; </td> 
-      <td class="calendartable" style="text-align: center; font-weight: bold;" colspan="4"><?php tr('десетици', 'tenths', 'Dutzende', 'десятки');?> </td>
+      <td class="calendartable" style="text-align: center; font-weight: bold;" colspan="4"><?php tr('десетици', 'tens', 'Zehner', 'десятки');?> </td>
       <td rowspan="11"> &nbsp; </td> 
-      <td class="calendartable" style="text-align: center; font-weight: bold;" colspan="4"><?php tr('стотици', 'hundreds', 'Hunderte', 'сотни');?> </td>
+      <td class="calendartable" style="text-align: center; font-weight: bold;" colspan="4"><?php tr('стотици', 'hundreds', 'Hunderter', 'сотни');?> </td>
       <td rowspan="11"> &nbsp; </td> 
       <td class="calendartable" style="text-align: center; font-weight: bold;" colspan="4"><?php tr('други', 'others', 'andere', 'другие'); ?> </td>
    </tr>
    <tr class="calendartable">
       <td class="calendartable"><?php tr('стойност', 'value', 'Wert', 'значение');?></td>
-      <td class="calendartable"><?php tr('Буква', 'letter', 'Wert', 'письмо');?></td>
+      <td class="calendartable"><?php tr('Буква', 'letter', 'Buchstabe', 'письмо');?></td>
       <td class="calendartable" colspan="2"><?php tr('Наименование', 'name', 'Name', 'имя');?></td> 
       <td class="calendartable"><?php tr('стойност', 'value', 'Wert', 'значение');?></td>
       <td class="calendartable"><?php tr('Буква', 'letter', 'Wert', 'письмо');?></td>
@@ -422,22 +422,22 @@ in die moderne Schreibweise mit arabischen Ziffern.
              Милиони - заграждане в кръгче от вълнички. <br/>
              Стотици милиони - заграждане в кръгче от кръстчета. <br/>
            <?php elseif ($lang == 'en') : ?>
-             Tenths of thousands had been represented as the corresponding 
-             letter for units surrounded in a circle. 
-             For example a surrounded in a cyrcle means 10 000.<br/>
-             Hundreds of thousands - corresponding letter surrounded with a dashed cyrcle.<br/>
-             Millions - corresponding letter surrounded in a cyrcle with wave lines.<br/> 
-             Hundreds of millions - corresponding letter surrounded in a cyrcle of crosses. <br/>
+             Tens of thousands were represented by enclosing the corresponding unit letter in a circle. 
+             For example, the letter а enclosed in a circle represents 10,000.<br/>
+             Hundreds of thousands - corresponding letter surrounded with a dashed circle.<br/>
+             Millions - corresponding letter surrounded in a circle with wave lines.<br/> 
+             Hundreds of millions - corresponding letter surrounded in a circle of crosses. <br/>
            <?php elseif ($lang == 'de') : ?>
-             Zehntausender wurden dargestellt, indem der entsprechende Einerbuchstabe mit einem Kreis umgeben wurde.<br/>
-             Hunderttausende - umgeben von einem gepunkteten Kreis. <br/>
-             Millionen - im Kreis der Wellen. <br/>
-             Hunderte von Millionen - Einfriedung in einem Kreis von Kreuzen. <br/>
+             Zehntausender wurden dargestellt, indem der entsprechende Einerbuchstabe eingekreist wurde.<br/>
+             Hunderttausender wurden durch einen gestrichelten Kreis gekennzeichnet.<br/>
+             Millionen wurden durch einen Kreis mit Wellenlinien dargestellt.<br/>
+             Hunderte Millionen wurden durch einen Kreis aus Kreuzen gekennzeichnet.<br/>
            <?php elseif ($lang == 'ru') : ?>
-             Десятки тысяч обозначались соответствующей буквой единиц, заключённой в кружок. Например а, вложенноев вокруг равно 10000. <br/>
-             Сотни тысяч - заключены в пунктирный круг. <br/>
-             Миллионы - кружатся в круге волн. <br/>
-             Сотни миллионов - вложение в круг крестов. <br/>
+             Десятки тысяч обозначались соответствующей буквой единиц, заключённой в кружок. 
+             Например, буква «а» в кружке обозначала 10 000.<br/>
+             Сотни тысяч обозначались пунктирным кружком.<br/>
+             Миллионы — кружком с волнистыми линиями.<br/>
+             Сотни миллионов — кружком из крестиков.<br/>
            <?php endif ?>
       </td>
    </tr>

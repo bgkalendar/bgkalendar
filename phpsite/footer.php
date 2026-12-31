@@ -2,14 +2,14 @@
 <div class="footerfloat">
  <span class="footer bold"><?php tr('Карта на сайта', 'Site Map', 'Seitenübersicht', 'Карта сайта');?></span>
  <ul>
-     <li><a class="footer" href=".?lang=<?php tr('bg', 'en', 'de', 'ru');?>"><span class="footer"><?php tr('Главна страница', 'Home', 'Grundseite', 'Главная страница');?></span></a></li>
+     <li><a class="footer" href=".?lang=<?php tr('bg', 'en', 'de', 'ru');?>"><span class="footer"><?php tr('Главна страница', 'Home', 'Startseite', 'Главная страница');?></span></a></li>
      <li>
          <a class="footer" href="kalendar-<?php tr('bg', 'en', 'de', 'ru');?>.php?lang=<?php tr('bg','en', 'de', 'ru');?>">
              <span class="footer">
                  <?php 
                  tr('Принципи на Българския Календар', 
                     'Bulgarian Calendar Principles', 
-                    'Grundsätze der bulgarischen Kalender', 
+                    'Grundsätze des bulgarischen Kalenders', 
                     'Принципы болгарского календаря');
                  ?>
              </span>
@@ -31,7 +31,7 @@
          <a class="footer" href="kupu%D0%BBu%D1%86a-<?php tr('bg','en', 'de', 'ru');?>.php?lang=<?php tr('bg','en', 'de', 'ru');?>">
              <span class="forum">
                  <?php 
-                 tr('Българска кирилица', 'Bulgarian cyrillic', 'Bulgarisch Kyrillisch', 'Болгарская кириллица');
+                 tr('Българска кирилица', 'Bulgarian Cyrillic', 'bulgarische Kyrilliza', 'Болгарская кириллица');
                  ?>
              </span>
          </a>

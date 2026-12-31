@@ -25,9 +25,9 @@
   <li><a href="#godina">Struktur des Jahres</a></li>
   <li><a href="#cikli">Zyklen für die Korrektur des Kalenders</a></li>
   <ul>
-     <li><a href="#4g">Vier Jahre Abschnitt</a></li>
-     <li><a href="#12g">Zwölf Jahre Abschnitt</a></li>
-     <li><a href="#60g">Sechzig Jahre Abschnitt (Sterntag)</a></li>
+     <li><a href="#4g">Vierjahreszeitraum</a></li>
+     <li><a href="#12g">Zwölfjahreszeitraum</a></li>
+     <li><a href="#60g">Sechzigjahreszeitraum (Sterntag)</a></li>
      <li><a href="#420g">Vierhundert und zwanzig Jahre Abschnitt (Sternwoche)</a></li>
      <li><a href="#1680g">Sternmonat</a></li>
      <li><a href="#20160g">Sternjahr</a></li>
@@ -1053,7 +1053,7 @@ ausreichend, weil die hohe Verstärkung des Kalenders nicht gerade ein Tag (24 S
 <br/><br/>
 Dies erfordert eine zusätzliche Anpassungen. Dieses System teilt die Kalenderperioden wie unten gezeigt.
 <br/>
-<h4><a name="4g">Vier Jahre Abschnitt</a></h4>
+<h4><a name="4g">Vierjahreszeitraum</a></h4>
 Alle vier Jahre im Kalenderjahr wird hinzugefügt, der zusätzliche Tag Bechti am Ende des 6. Monats. 
 Die Jahre, in denen wir einen Schalttag Bechti hinzugefügt haben, würde Schaltjahr nennen, vor Jahren, 
 und diejenigen, in denen wir kein Schalttag haben - würde Nichtschaltjahr nennen.
@@ -1074,7 +1074,7 @@ und diejenigen, in denen wir kein Schalttag haben - würde Nichtschaltjahr nenne
     </td>
    </tr>
 </table>
-<h4><a name="12g">Zwölf Jahre Abschnitt</a></h4>
+<h4><a name="12g">Zwölfjahreszeitraum</a></h4>
 Bilden Sie drei vier-Jahres-Abschnitt einen Zeitraum von 12 Jahren. Dieser Zeit zeichnet sich durch die 
 Anpassung der Kalender aber, das ist etwas Besonderes für jedes Jahr des Zyklus ist 12-Year-Old Tier- und daher 
 im Vergleich ist der Zyklus Tier genannt. Verschiedene Forscher nehmen unterschiedlichen Reihenfolge der 
@@ -1227,7 +1227,7 @@ In weiblichen Periode-Jahren innerhalb der Frist zu erfüllen, mit den Tieren de
 Geschlechts. Zwölfjährlichen Perioden entsprechen anderen fuhren Kurzurlaub - männlich und weiblich.
 
 <br/><br/> 
-<h4><a name="60g">Sechzig Jahre Abschnitt (Sterntag)</a></h4>
+<h4><a name="60g">Sechzigjahreszeitraum (Sterntag)</a></h4>
 Zeitraum von 60 Jahren oder 5 zwölf Jahre Zyklus oder 15 vier Jahres Zyklus 
 der Zyklus wird konventionell von Jordan Wultschew - Sterntag genannt.
 Seit der 60-Jahres-Zyklus ein Vielfaches von 4 ist, endet es in der Regel Sprung

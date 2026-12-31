@@ -134,14 +134,14 @@
 <!--
 <div style="border-radius: 1em; border: 1px solid green; background: lightgreen; max-width: 80%; min-height: 3em; padding: 1em; text-align: center;">
   <?php if ($lang == 'bg') : ?>
-    Със съдействието на <a href="https://kitkazdravets.bg/">Фондация Китка Здравец</a>, се набират доброволци за бъдещо развитие на Проекта Българският Календар. 
-    За повече информация, моля <a href="https://kitkazdravets.bg/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%8F%D1%82-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80/">Вижте Тук</a>.
+    Със съдействието на <a href="https://kitkazdravets.bg/">Фондация «Китка Здравец»</a> набираме доброволци за бъдещо развитие на Проекта Българският Календар. 
+    За повече информация, моля <a href="https://kitkazdravets.bg/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%8F%D1%82-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80/">вижте тук</a>.
     <br/>
   <?php elseif ($lang == 'en') : ?>
-    With the cooperation of <a href="https://kitkazdravets.bg">Kitka Zdravets Foundation</a>, we are looking for volunteers to help further develop the Bulgarian Calendar project. 
+    With the support of the <a href="https://kitkazdravets.bg">Kitka Zdravets Foundation</a>, we are looking for volunteers to help further develop the Bulgarian Calendar project.
     For more information, please <a href="https://kitkazdravets.bg/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%8F%D1%82-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80/">see here</a>.
   <?php elseif ($lang == 'de') : ?>
-    In Zusammenarbeit mit der <a href="https://kitkazdravets.bg">Kitka Zdravets Foundation</a> suchen wir Freiwillige, um den bulgarischen Kalender weiter zu verbessern.
+    Gemeinsam mit der Stiftung <a href="https://kitkazdravets.bg">«Kitka Zdrawets»</a> suchen wir Freiwillige, die an der Weiterentwicklung des Projekts «Bulgarischer Kalender» mitwirken möchten.
     Weitere Informationen <a href="https://kitkazdravets.bg/%D0%B1%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8%D1%8F%D1%82-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80/">finden Sie hier</a>.
   <?php elseif ($lang == 'ru') : ?>
     В сотрудничестве с <a href="https://kitkazdravets.bg">фондом «Китка Здравец»</a> мы ищем добровольцев для дальнейшего развития проекта «Болгарский календарь».
@@ -316,7 +316,7 @@
                 echo seqPrefix($periodsbg[2]->getNumber()+1, 'fnnm'); 
                 tr(' от началото на Четиригодие', 
                    ' from the beginning of four year period', 
-                   ' von dem Anfang als vier Jahre lange Abschnitt', 
+                   ' seit Beginn des Vierjahreszeitraums', 
                    ' с начала четырёхлетнего периода');
                 ?>
                 <br/>
@@ -325,7 +325,7 @@
                 echo seqPrefix($yearbginstaryear, 'fnnm'); 
                 tr(' от началото на 60 годишния Звезден Ден', 
                    ' from the beginning of the 60 year long Star Day', 
-                   ' von dem Anfang als 60 Jahre lange Sternwoche', 
+                   ' seit Beginn des 60-jährigen Sterntages', 
                    ' с начала очередного 60-летнего Звездного Дня');
                 ?>
            </td>

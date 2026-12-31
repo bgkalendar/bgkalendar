@@ -18,7 +18,7 @@
 
 <h3><a name="chatalarski"></a><?php tr('Чаталарски надпис', 'Chatalar Inscription', 'Tschatalarinschrift', 'Чаталарский надпись');?></h3>
 <?php if ($lang == 'bg') : ?>
-  Чаталарският надпис е издълбан върху каменна колона надпис направен по поръка на българския владетел Омуртаг. 
+  Чаталарският надпис е издълбан върху каменна колона и е направен по поръка на българския владетел Омуртаг. 
   Намерен е през 1905 година близо до село Чаталар (днешното <a href="https://osm.org/go/x1sXryc--?m=">село Хан Крум</a>, близо до град Шумен) 
   от археолога Рафаил Попов по време на археологически разкопки. 
   <br/>
@@ -36,7 +36,7 @@
   Според Александра Делова (виж секция <a href="links/Astronomiya-na-PraBalgarite-Aleksandra-Delova.pdf">Връзка с други календарни системи</a>),
   тя съответства на 821<sup>-ва</sup> горина от Григорианския календар.
 <?php elseif ($lang == 'en') : ?>
-The translation of this paragraph is not ready yet. If you want to contribute to that translation, please contact admin [a] bgkalendar.com. Link to the <a href="iztochnici.php?lang=bg#chatalarski">bulgarian version</a>.
+The translation of this paragraph is not ready yet. If you want to contribute to that translation, please contact admin [a] bgkalendar.com. Link to the <a href="iztochnici.php?lang=bg#chatalarski">Bulgarian version</a>.
 <?php elseif ($lang == 'de') : ?>
 Die Übersetzung ist noch nicht fertig. Um diesen Absatz zu übersetzen, wenden Sie sich bitte an admin [a] bgkalendar.com.  Link zu einer Seite <a href="iztochnici.php?lang=en#chatalarski">in Englisch</a>.
 <?php elseif ($lang == 'ru') : ?>
@@ -54,7 +54,7 @@ Die Übersetzung ist noch nicht fertig. Um diesen Absatz zu übersetzen, wenden 
       <td colspan="31">&nbsp;</td>
    </tr>
    <tr style="text-align: center;">
-      <th style="text-align: right;"><?php tr('Източна Римска Империя:', 'Eastern Roman Empire:', 'Oströmische Reich:', 'Восто́чная Ри́мская импе́рия:');?> </th>
+      <th style="text-align: right;"><?php tr('Източна Римска Империя:', 'Eastern Roman Empire:', 'Oströmisches Reich:', 'Восто́чная Ри́мская импе́рия:');?> </th>
       <td colspan="19" style="border-bottom: 1px solid blue;">&nbsp;</td>
       <td colspan="12" class="verticalseparator" style="border-bottom: 1px solid blue;"><?php tr('14<sup>-ти</sup> Индикт', '14<sup>-th</sup> Indiction', '14 Indiction', '14<sup>-тий</sup> Индикт');?></td>
       <td colspan="12" class="verticalseparator" style="border-bottom: 1px solid blue;"><?php tr('15<sup>-ти</sup> Индикт', '15<sup>-th</sup> Indiction', '15 Indiction', '15<sup>-тий</sup> Индикт');?></td>
@@ -70,7 +70,7 @@ Die Übersetzung ist noch nicht fertig. Um diesen Absatz zu übersetzen, wenden 
       <td colspan="19" class="verticalseparator" style="border-bottom: 1px solid blue;">&nbsp;</td>
    </tr>
    <tr style="text-align: center;">
-      <th style="text-align: right;"><?php tr('Древният Български Календар:', 'Ancient Bulgarian Calendar:', 'Bulgarisch Kalender:', 'Болгарский Календарь:');?> </th>
+      <th style="text-align: right;"><?php tr('Древният Български Календар:', 'Ancient Bulgarian Calendar:', 'Alter bulgarischer Kalender:', 'Болгарский Календарь:');?> </th>
       <td colspan="13" style="border-bottom: 1px solid blue;">&nbsp;</td>
       <td colspan="12" class="verticalseparator" style="border-bottom: 1px solid blue;">&nbsp;</td>
       <td colspan="12" class="verticalseparator" style="border-bottom: 1px solid blue;">&nbsp; <b><?php tr('ШЕГОР', 'SHEGOR', 'SCHEGOR', 'ШЕГОР');?></b></td>
@@ -126,10 +126,10 @@ Die Übersetzung ist noch nicht fertig. Um diesen Absatz zu übersetzen, wenden 
   Днес колоната се съхранява в <a href="https://osm.org/go/x1DHaROM0--?m=">Националния Археологически Музей в София</a>, 
   а нейно копие можете да откриете също и в <a href="https://osm.org/go/x1tlnoGYQ?m=">археологическия музей на град Плиска</a>
 <?php elseif ($lang == 'en') : ?>
-  This is well represented in our model of the calendar. Please check <a href="index.php?cg=21-06-821&lang=en">whow the Ancient Bulgarian Calendar looked like for year 821</a> of the Gregorian Calendar.
+  This is also reflected in our calendar model. See what the <a href="index.php?cg=21-06-821&lang=en">Ancient Bulgarian Calendar looked like in the year 821</a> according to the Gregorian calendar.
   <br/><br/>
-  Today the column is kept in <a href="https://osm.org/go/x1DHaROM0--?m=">National Archeological Museum in Sofia</a>, 
-  and a copy of it can be found als in the <a href="https://osm.org/go/x1tlnoGYQ?m=">archeological museum in the town of Pliska</a>
+  Today the column is kept in <a href="https://osm.org/go/x1DHaROM0--?m=">National Archaeological Museum in Sofia</a>, 
+  A copy can also be found at the <a href="https://osm.org/go/x1tlnoGYQ?m=">archeological museum in the town of Pliska</a>
 <?php elseif ($lang == 'de') : ?>
 <?php elseif ($lang == 'ru') : ?>
 <?php endif ?>

@@ -163,22 +163,22 @@ Vorschau
        var errors = false;
        var count = document.getElementById("count");
        if (count.value == null || count.value == undefined || count.value == "" || count.value.trim() == "" || isNaN(count.value) || count.value.length > 20) {
-         countMessage.innerHTML = "<?php tr('Броя трябва да е цяло положително число.', 'Count must be positive integer number.', 'Dieser Wert muss eine positive ganze Zahl sein.', 'Это значение должно быть положительным целым числом.');?>";
+         countMessage.innerHTML = "<?php tr('Броя трябва да е цяло положително число.', 'The quantity must be a positive integer.', 'Dieser Wert muss eine positive ganze Zahl sein.', 'Это значение должно быть положительным целым числом.');?>";
          errors = true;
        }  
        var recipient = document.getElementById("recipient");
        if (recipient.value == null || recipient.value == undefined || recipient.value == "" || recipient.value.length > 100) {
-         recipientMessage.innerHTML = "<?php tr('Получателят е задължителен', 'The name of recipient should be entered.', 'The name of recipient should be entered.', 'Имя получателя должно быть введено.');?>";
+         recipientMessage.innerHTML = "<?php tr('Получателят е задължителен', 'Please enter the name of the recipient.', 'The name of recipient should be entered.', 'Имя получателя должно быть введено.');?>";
          errors = true;
        } 
        var address = document.getElementById("address");
        if (address.value == null || address.value == undefined || address.value == "" || address.value.length > 200) {
-         addressMessage.innerHTML = "<br/><?php tr('Адресът за доставка е задължителен.', 'The address for delivery should not be empty.', 'Die Lieferadresse sollte nicht leer sein.', 'Адрес доставки должен не быть пустым.');?>";
+         addressMessage.innerHTML = "<br/><?php tr('Адресът за доставка е задължителен.', 'The address for delivery should not be empty.', 'Die Lieferadresse sollte nicht leer sein.', 'Необходимо указать адрес доставки.');?>";
          errors = true;
        } 
        var phone = document.getElementById("phone");
        if (phone.value == null || phone.value == undefined || phone.value == "" || phone.value.length > 100) {
-         phoneMessage.innerHTML = "<?php tr('Телефонът за връзка е задължителен.', 'The phone contact is required.', 'Der Telefonkontakt ist erforderlich.', 'Требуется телефонный контакт.');?>";
+         phoneMessage.innerHTML = "<?php tr('Телефонът за връзка е задължителен.', 'Please enter a contact phone number.', 'Bitte geben Sie eine Telefonnummer an.', 'Требуется телефонный контакт.');?>";
          errors = true;
        } 
        if (errors) {
@@ -192,11 +192,11 @@ Vorschau
    <input type="hidden" name="lang", value="<?php tr('bg', 'en', 'de', 'ru');?>" />
    <table>
      <tr>
-       <td><?php tr('Брой*', 'Count', 'Wie viele', 'Сколько');?>: </td><td><input type="text" name="count" value="1" size="10" id="count" onchange="javascript:recalc();" onkeyup="javascript:recalc();"/>
+       <td><?php tr('Брой*', 'Count', 'Anzahl', 'Сколько');?>: </td><td><input type="text" name="count" value="1" size="10" id="count" onchange="javascript:recalc();" onkeyup="javascript:recalc();"/>
        <b><font color="red"><span id="countmessage"></span></font></b></td>
      </tr>
      <tr>
-       <td><?php tr('Получател*', 'Recipient*', 'Empfänger','Получатель');?>:</td><td><input type="text" name="recipient" id="recipient" style="min-width: 22em;" placeholder="<?php tr('Иван Петров | Иванка Петрова', 'Ivan Petrov | Ivanka Petrova', 'Iwan Petrow | Iwanka Petrowa', 'Иван Петров | Иванка Петрова');?>">
+       <td><?php tr('Получател*', 'Recipient*', 'Empfängername','Получатель');?>:</td><td><input type="text" name="recipient" id="recipient" style="min-width: 22em;" placeholder="<?php tr('Иван Петров | Иванка Петрова', 'Ivan Petrov | Ivanka Petrova', 'Iwan Petrow | Iwanka Petrowa', 'Иван Петров | Иванка Петрова');?>">
        <b><font color="red"><span id="recipientmessage"><?php echo $recipientmessage;?></span></font></b></td>
      </tr>
      <tr>
@@ -215,13 +215,13 @@ Vorschau
        <td></td><td><b><span name="price" id="price"></span></b>лв</td>
      </tr>
      <tr>
-       <td></td><td><?php tr('Цена за доставка не е включена', 'The price of the post delivery not included.', 'Der Preis der Postlieferung ist nicht inbegriffen.', 'Цена почтовой доставки не включена.');?></td>
+       <td></td><td><?php tr('Цена за доставка не е включена', 'The delivery cost is not included in the price.', 'Der Preis der Postlieferung ist nicht inbegriffen.', 'Цена почтовой доставки не включена.');?></td>
      </tr>
      <tr>
-       <td>&nbsp;</td><td><input type="submit" name="submit" value="<?php tr('Вземи своя хартиен календар', 'Take your paper calendar', 'Nehmen Sie Ihren Papierkalender', 'Возьмите свой бумажный календарь');?>"></td>
+       <td>&nbsp;</td><td><input type="submit" name="submit" value="<?php tr('Вземи своя хартиен календар', 'Get your printed calendar', 'Nehmen Sie Ihren Papierkalender', 'Возьмите свой бумажный календарь');?>"></td>
      </tr>
      <tr>
-       <td>&nbsp;</td><td><?php tr('Или се свържете по електронна поща със', 'Alternatively, you may simply contact us on E-mal ', 'Alternativ können Sie uns einfach über E-mal kontaktieren ', 'Кроме того, вы можете просто связаться с нами на ');?><br/> <u>admin [а] bgkalendar.com</u></td>
+       <td>&nbsp;</td><td><?php tr('Или се свържете по електронна поща със', 'Alternatively, you may simply contact us on E-mail ', 'Alternativ können Sie uns einfach über E-mal kontaktieren ', 'Кроме того, вы можете просто связаться с нами на ');?><br/> <u>admin [а] bgkalendar.com</u></td>
      </tr>
      
    </table>

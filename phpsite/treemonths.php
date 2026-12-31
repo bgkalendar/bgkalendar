@@ -178,7 +178,7 @@ $prefix = 'mobile';
 <a name="changeddate"/>
 
 <div style="float: left; margin-right: 2em; max-width: 46%;">
-   <span class="calendartypetitle"><?php tr('Древен Български<br/> Календар', 'Ancient Bulgarian Calendar', 'Der uralt Bulgarish Kalender', 'Древний Болгарский Календарь'); ?></span>
+   <span class="calendartypetitle"><?php tr('Древен Български<br/> Календар', 'Ancient Bulgarian Calendar', 'Der alte bulgarische Kalender', 'Древний Болгарский Календарь'); ?></span>
    <br/>
    <nobr><?php tr('Ден',   'Day',   'Tag',   'День');   echo ": "; echo $daybgformatted;?>,</nobr><br/>
    <nobr><?php tr('Месец', 'Month', 'Monat', 'Месяц');  echo ": "; echo $periodsbg[1]->getStructure()->getName($lang);?>,</nobr><br/>
@@ -211,7 +211,7 @@ $prefix = 'mobile';
 </div>
 
 <div style="float: left; max-width: 46%;">
-   <span class="calendartypetitle"><?php tr('<nobr>Съвременен Григориански</nobr><br/> Календар', 'Modern Gregorian Calendar', 'Modernen Gregorischen Kalender', 'Современный Григорианский Календарь');?></span>
+   <span class="calendartypetitle"><?php tr('<nobr>Съвременен Григориански</nobr><br/> Календар', 'Modern Gregorian Calendar', 'Der moderne gregorianische Kalender', 'Современный Григорианский Календарь');?></span>
    <br/>
    <nobr><?php tr('Ден', 'Day', 'Tag', 'День');?>: <?php echo formatMinimumDigits($daygr, 2);?>,</nobr><br/>
    <nobr><?php tr('Месец', 'Month', 'Monat', 'Месяц');?>: <?php echo $periodsgr[1]->getStructure()->getName($lang);?>,</nobr><br/>

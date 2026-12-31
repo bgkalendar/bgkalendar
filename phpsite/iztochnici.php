@@ -29,8 +29,8 @@
 <?php include('navigation.php');?>
 
 <ul>
-  <li><a href="#imennik"><?php tr('Имменник на българските владетели', 'Name List of Bulgarian Rulers', 'Namensliste der bulgarischen Rullers', 'Именник болгарских правителей');?></a></li>
-  <li><a href="#chatalarski"><?php tr('Чаталарски надпис', 'Chatalar Inscription', 'Tschatalarinschrift', 'Чаталарский надпись');?></a></li>
+  <li><a href="#imennik"><?php tr('Именник на българските владетели', 'Name List of Bulgarian Rulers', 'Namensliste der bulgarischen Herrscher', 'Именник болгарских правителей');?></a></li>
+  <li><a href="#chatalarski"><?php tr('Чаталарски надпис', 'Chatalar Inscription', 'Tschatalar-Inschrift', 'Чаталарская надпись');?></a></li>
   <li><a href="#tudordoksov"><?php tr('Приписка на Тудор черноризец Доксов', 'Postscript of chernorizets Tudor Doksov', 'Nachtrag von Tudor Doksov', 'Приписька чёрноризца Тудора Доксова');?></a></li>
 </ul>
 
