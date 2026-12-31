@@ -9,7 +9,7 @@
    --> 
    <link rel="stylesheet" type="text/css" href="navigation.css" /> 
    <link rel="stylesheet" type="text/css" href="bgkalendar.css" /> 
-   <title>Болгарский календарь</title>
+   <title>Българският календар</title>
    <style>
    @font-face {
      font-family: animals;
@@ -21,36 +21,36 @@
 <?php include('navigation.php');?>
 <p>
 <ul>
-  <li><a href="#nachalo">Введение</a></li>
-  <li><a href="#godina">Структура года</a></li>
-  <li><a href="#cikli">Циклы коррекции календаря</a></li>
+  <li><a href="#nachalo">Начало</a></li>
+  <li><a href="#godina">Структура на годината</a></li>
+  <li><a href="#cikli">Цикли за корекция на календара</a></li>
   <ul>
-     <li><a href="#4g">Четырёхлетний период</a></li>
-     <li><a href="#12g">Двенадцатилетний период</a></li>
-     <li><a href="#60g">Шестидесятилетний период</a></li>
-     <li><a href="#420g">Четырёхсотдвадцатилетний период (звёздная неделя)</a></li>
-     <li><a href="#1680g">Звёздный месяц</a></li>
-     <li><a href="#20160g">Звёздный год</a></li>
-     <li><a href="#80640g">Период из четырёх звёздных лет</a></li>
-     <li><a href="#10080000g">Звёздная эпоха</a></li>
+     <li><a href="#4g">Четиригодишен период</a></li>
+     <li><a href="#12g">Дванадесет годишен период</a></li>
+     <li><a href="#60g">Шейсет годишен период</a></li>
+     <li><a href="#420g">Четиристотин и двайсет годишен период (звездна седмица)</a></li>
+     <li><a href="#1680g">Звезден месец</a></li>
+     <li><a href="#20160g">Звездна година</a></li>
+     <li><a href="#80640g">Период от четири звездни години</a></li>
+     <li><a href="#10080000g">Звездна епоха</a></li>
   </ul>
 </ul>
-Болгарский календарь — это календарь древних булгар, 
-реконструированный на основе письменных исторических источников 
-(<a href="iztochnici.php#imennik?lang=<?php tr('bg', 'en', 'de', 'ru');?>">Именник
-болгарских правителей</a>, а также народных преданий и легенд. <br/>
-Существуют исследования разных учёных, выводы которых порой 
-существенно различаются.
+Българският календар е календарът на древните българи 
+възстановен по писмени исторически данни 
+(<a href="iztochnici.php#imennik?lang=<?php tr('bg', 'en', 'de', 'ru');?>">Именник на 
+Българските Владетели</a>) и по народни предания и легенди. <br/>
+Съществуват изследвания на различни учени, които понякога доста 
+се различават по направените изводи.
 </p>
 
-<h3><a name="nachalo">Введение</a></h3>
-Разные исследователи по-разному определяют начало календаря.
-В нашей модели за начало календаря принята дата 
-— день зимнего солнцестояния (21 декабря) 5506 года до Рождества Христова. Иными словами, можно считать, 
- 
-что первый год болгарского летоисчисления почти совпадает 
-с 5505 годом до Рождества Христова по григорианскому 
- календарь<br/>
+<h3><a name="nachalo">Начало</a></h3>
+Различни изследователи приемат различна точка за начало на келендара.
+В нашият календарен модел датата, която е приета за начало на календара 
+е денят на зимното слънцестоене (21<sup>-ви</sup> Декември) през 
+5506 година преди Христа - с други думи можем да приемем, 
+че първата година от българското летоброене съвпада почти 
+напълно със 5505 година преди Христа по григорианския 
+календар<br/>
 <br/>
 <table>
    <tr>
@@ -94,11 +94,12 @@
    </tr>
    <tr>
         <td class="calendartable"  colspan="18" align="right" 
-            bgcolor="lightgray">Декабрь 5506 года до Рождества Христова
+            bgcolor="lightgray">Декември 5506<sup>-та</sup> 
+            година преди Христа
         </td>
         <td class="calendartable" bgcolor="lightblue" 
       colspan="18">
-       Январь 5505 года до Рождества Христова
+      Януари 5505<sup>-та</sup> година преди Христа
   </td>
    </tr>
    <tr>
@@ -142,8 +143,8 @@
        <td colspan="7">&nbsp;</td>
        <td class="calendartable" bgcolor="yellow" 
            colspan="29">
-     Первый месяц первого года болгарского 
-     летоисчисления
+     Първи месец от година 1<sup>-ва</sup> от българското 
+     летоброене
        </td>
    </tr>
    <tr>
@@ -154,15 +155,17 @@
         <td colspan="7">&nbsp;</td>
         <td colspan="29"class="calendartdleftseparator">
       <font color="darkblue">
-      Зимнее солнцестояние (самый короткий день, самая длинная ночь)
+      Зимно слънцестоене (най-къс ден, най-дълга нощ)
       </font>
   </td>
    </tr>
 </table>
 <br/>
-При расчётах и сопоставлении с григорианским и/или юлианским 
-календарём следует учитывать, что ни в одном из этих календарей 
-нет нулевого года: за первый год до Рождества Христова непосредственно следует первый год нашей эры.<br/>
+При изчисления и съпоставка с Григорианския и/или Юлианския 
+календар трябва да се има предвид че и при двата календара 
+не съществува нулева година - тоест 1<sup>-ва</sup> година 
+преди Христа е непосредствено следвана от 
+1<sup>-ва</sup> година след Христа.<br/>
 <br/>
 <table>
    <tr>
@@ -207,48 +210,48 @@
    <tr>
         <td class="calendartable" class="calendartable" 
       colspan="18" align="right" bgcolor="lightgray">
-      Декабрь первого года до Рождества Христова
+      Декември 1<sup>-ва</sup> година преди Христа
   </td>
-        <td class="calendartable" bgcolor="lightblue" colspan="18">Январь первого года нашей эры</td>
+        <td class="calendartable" bgcolor="lightblue" colspan="18">Януари 1<sup>-ва</sup> година след Христа</td>
 
    </tr>
 </table>
 <br/>
 
-<h3><a name="godina">Структура года</a></h3>
-По мнению исследователей, год делился на 12 месяцев и один или два дополнительных дня (в високосный год), которые не входили ни в один месяц. 
-Месяцы объединялись в кварталы по три месяца. В каждом квартале первый месяц насчитывал 31 день, а два остальных — по 30 дней<a href="#poyasnenie1">*</a>. Таким образом, каждый квартал состоял из 91 дня, а четыре квартала — из 364 дней. В конце года (по некоторым предположениям — в начале) добавлялся ещё один день, не входивший ни в один месяц и называвшийся Эни. 
-Современным аналогом дня Эни считается Игнаждень, который также называют Енаждень.
-С учётом дня Эни в году насчитывается 365 дней. <br/>
-Как и в юлианском и григорианском календарях, раз в четыре года по определённым правилам добавляется високосный день. Подобно дню 
-Эни, он не входит ни в один месяц и располагается после шестого месяца, перед началом седьмого. Этот високосный день назывался Бехти.
-Современным аналогом дня Бехти считается Еньовдень.<br/>
+<h3><a name="godina">Структура на годината</a></h3>
+Според изследователите годината се е деляла на 12 месеца + един или два (при високосна година) служебни дена които са били извън рамките 
+на месеците. Месеците били групирани на тримесечия от по 3 месеца. В рамките на всяко всяко тримесечие първият месец имал 31 дена, а останалите два месеца по 30 дена<a href="#poyasnenie1">*</a>. Така всяко тримесечие има 91 дена или това прави 364 дена за 4-те тримесечия. В края на годината (а според някои в началото) е добавян един допълнителен ден който е извън рамките на месец и се е наричал Ени. 
+Аналог на денят Ени е днешният Игнажден, наричан също и еднажден.
+Считано заедно с денят Ени, годината има вече 365 дена. <br/>
+Подобно на Юлиянския и Грегориянския календар, веднъж на 4 години по определени правила се добавя високосен ден. Високосният ден, подобно на 
+денят Ени е извън рамките на месец и се постава след края на 6-ти месец и преди началото на 7-мия месец. Високосният ден се е наричал Бехти.
+Аналог на денят Бехти е днешният Еньовден.<br/>
 <br/>
-В нашей модели день Бехти условно показан как последний, 31-й день шестого месяца только в високосный год, а день Эни — как последний, 31-й день двенадцатого месяца.
+В нашият модел изобразяваме условно ден Бехти като последен 31<sup>-ви</sup> ден в Шести месец само при високосна година, а ден Ени като последен 31<sup>-ви</sup> ден в Дванайсети месец.
 <br/>
 <br/>
 
 <table border="0" style="margin: 10px; border: 10px;">
    <tr>
        <td class="calendartable" style="vertical-align: bottom;" rowspan="2">
-        <div class="calendarvertical yearperiod bottomspace">Первое полугодие</div>
+        <div class="calendarvertical yearperiod bottomspace">Първо Полугодие</div>
        </td>
        <td class="calendartable" style="vertical-align: bottom;">
-        <div class="calendarvertical yearperiod bottomspace">Первый квартал</div>
+        <div class="calendarvertical yearperiod bottomspace">Първо Тримесечие</div>
        </td>
        <td>
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Первый месяц</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Месец Първи</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable">1</td>
@@ -300,16 +303,16 @@
        <td>
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Второй месяц</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Месец Втори</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable"></td>
@@ -361,16 +364,16 @@
        <td>
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Третий месяц</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Месец Трети</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable"></td>
@@ -422,21 +425,21 @@
    </tr>
    <tr>
        <td class="calendartable" style="vertical-align: bottom;">
-        <div class="calendarvertical yearperiod bottomspace">Второй квартал</div>
+        <div class="calendarvertical yearperiod bottomspace">Второ Тримесечие</div>
        </td>
        <td style="vertical-align: top;">
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Четвёртый месяц</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Месец Четвърти</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable">1</td>
@@ -488,16 +491,16 @@
        <td style="vertical-align: top;">
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Пятый месяц</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Месец Пети</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable"></td>
@@ -549,16 +552,16 @@
        <td style="vertical-align: top;">
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Шестой месяц</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Месец Шести</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable"></td>
@@ -606,31 +609,31 @@
              <td class="calendartable">30</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendartable" colspan="7">День Бехти</td>
+             <td class="calendartable" colspan="7">Ден Бехти</td>
          </tr>
      </table>
        </td>
    </tr>
    <tr>
        <td class="calendartable" style="vertical-align: bottom;" rowspan="2">
-        <div class="calendarvertical yearperiod bottomspace">Второе полугодие</div>
+        <div class="calendarvertical yearperiod bottomspace">Второ Полугодие</div>
        </td>
        <td class="calendartable" style="vertical-align: bottom;">
-        <div class="calendarvertical yearperiod bottomspace">Третий квартал</div>
+        <div class="calendarvertical yearperiod bottomspace">Трето Тримесечие</div>
        </td>
        <td>
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Седьмой месяц</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Месец Седми</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable">1</td>
@@ -682,16 +685,16 @@
        <td>
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Восьмой месяц</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Месец Осми</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable"></td>
@@ -743,16 +746,16 @@
        <td>
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Девятый месяц</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Месец Девети</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable"></td>
@@ -804,7 +807,7 @@
    </tr>
    <tr>
        <td class="calendartable" style="vertical-align: bottom;">
-        <div class="calendarvertical yearperiod bottomspace">Четвёртый квартал</div>
+        <div class="calendarvertical yearperiod bottomspace">Четвърто Тримесечие</div>
        </td>
        <td style="vertical-align: top">
            <table class="calendartable">
@@ -812,17 +815,17 @@
          <td class="calendartable" 
                    colspan="7" 
                    style="text-align: center;">
-                  Десятый месяц
+                  Месец Десети
                </td>
        </tr>
        <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
        </tr>
        <tr class="calendartable">
          <td class="calendartable">1</td>
@@ -877,17 +880,17 @@
          <td class="calendartable" 
                    colspan="7" 
                    style="text-align: center;">
-                 Одиннадцатый месяц
+                 Месец Единайсети
                </td>
        </tr>
        <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
        </tr>
        <tr class="calendartable">
          <td class="calendartable"></td>
@@ -942,17 +945,17 @@
         <td class="calendartable" 
                   colspan="7" 
                   style="text-align: center;">
-               Двенадцатый месяц
+               Месец Дванайсети
               </td>
       </tr>
       <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
       </tr>
       <tr class="calendartable">
         <td class="calendartable"></td>
@@ -1000,173 +1003,173 @@
         <td class="calendartable">30</td>
       </tr>
       <tr class="calendartable">
-        <td class="calendartable" colspan="7">День Эни</td>
+        <td class="calendartable" colspan="7">Ден Ени</td>
       </tr>
      </table>
        </td>
    </tr>
 </table>
 
-Предполагается, что дни Эни и Бехти не входят и в состав недели.
-Это так называемые дни, которые «не считаются». Без них остальные учитываемые дни образуют ровно 52 недели. 
-Таким образом, если год начинается в понедельник, следующий год 
-тоже начнётся в понедельник.
-Каждая календарная дата навсегда закрепляется за определённым 
-днём недели. 
+Предполага се, че дните Ени и Бехти, не влизат и в рамките на седмица.
+Това са така наречените - дни които не се &#xab;броят&#xbb;. Без тях, останалите дни, които се броят, образуват точно кръгло 52 седмици. 
+Така че ако годината започва в понеделник, следващата година 
+ще започва също в понеделник.
+Всяка календарна дата остава фиксирана завинаги в точно 
+определен ден от седмицата. 
 <br/><br/>
-Некоторые исследователи предполагают, что болгарская неделя 
-начиналась с воскресенья. Основанием для этого предположения служит название 
-среды, которое означает середину недели.<br/>
-Согласно другой гипотезе, понедельник считался 
-первым днём недели. Основанием для этой гипотезы служат 
-названия дней недели: 
-вторник, четверг и пятница означают соответственно второй, 
-четвёртый и пятый. То есть если вторник — второй день, понедельник должен 
-быть 
-первым.<br/>
-В нашей модели используются условные названия дней недели — 
-1<sup>-й</sup>, 2<sup>-й</sup>, 3<sup>-й</sup>, 
-4<sup>-й</sup>, 5<sup>-й</sup>, 6<sup>-й</sup> и 
-7<sup>-й</sup>.
+Някои изследователи предполагат, че българската седмица е 
+започвала с неделя. Основание за такова предположение е името на 
+ден сряда - със значение среда (на седмицата).<br/>
+Алтернативно предположение е че понеделник е бил считан за 
+първи ден. Основанията за подобно алтернативно предположение са 
+имената на дните 
+вторник, четвъртък и петък - със значение съответно - втори, 
+четвърти и пети. Тоест ако вторник е втори ден, то понеделник би 
+трябвало да 
+е първи.<br/>
+В нашия модел, приемаме условни имена на дните от седмицата - 
+1<sup>-ви</sup>, 2<sup>-ри</sup>, 3<sup>-ти</sup>, 
+4<sup>-ти</sup>, 5<sup>-ти</sup>, 6<sup>-ти</sup> и 
+7<sup>-ми</sup>.
 <br/><br/>
-В любом случае дни древней недели не совпадали с днями 
-недели, которые используются в современном григорианском 
+При всички положения дните от седмицата са се разминавали с дните 
+от седмицата които отчитаме по съвременния Грегориянски 
 календар. 
-Это связано с тем, что в современном календаре нет дней, которые не 
-учитываются и не входят в состав недели. Как уже говорилось, 
-в болгарском календаре такими днями являются Эни и Бехти.
+Това е така защото при съвременния календар, няма дни които не 
+се броят и не влизат в състава на седмицата. Както казахме 
+в българският календар, такива дни са Ени и Бехти.
 <br/><br/>
-В нашей модели болгарского календаря дни недели показаны в соответствии с современным григорианским календарём.
+В нашият модел на българският календар сме показали дните от седмицата така както те са валидни за съвременния григориянски календар.
 
 
 
 <br/>
 <br/>
-<a name="poyasnenie1">* — Существуют также гипотезы, согласно которым в пределах
-квартала первый и второй месяцы могли иметь по 30 дней,
-а третий месяц — 31 день. Общее для всех гипотез состоит в том,
-что год делится на кварталы по 91 дню.</a>
+<a name="poyasnenie1">* - Съществуват също хипотези че в рамките 
+на тримесечие първият и вторият месец са били с по 30 дена 
+а третият месец е имал 31 дена. Общото при всички хипотези е 
+че годината се разделя на тримесечия от по 91 дена.</a>
 
 <br/>
 <br/>
 <br/>
-<h3><a name="cikli">Циклы коррекции календаря</a></h3>
-Тропический год — время, за которое Земля совершает 
-полный оборот вокруг Солнца, — составляет 365,242 190 419 
-суток, 
-то есть 365 дней, 5 часов, 48 минут и 45,5 секунды. Поэтому при 
-календарном годе продолжительностью 365 дней календарь ежегодно опережает 
-астрономический год примерно на четверть суток 
-(5 часов, 48 минут и 45,5 секунды). За четыре года 
-календарный год начинается примерно на один день раньше, чем 
-Земля завершает свой оборот вокруг Солнца. 
+<h3><a name="cikli">Цикли за корекция на календара</a></h3>
+Тропическата земна година - тоест времето за което Земята прави 
+една пълна обиколка около слънцето се равнява на 365,242 190 419 
+земни дена - 
+тоест 365 дни, 5 часа, 48 минути и 45,5 секунди. Така при 
+календарна година от 365 дена, календарната година избързва с 
+около четвърт ден 
+(5 часа, 48 минути и 45,5 секунди) всяка година. За 4 години 
+календарната година вече започва с приблизително 1 ден по преди 
+да е завършила обиколката на Земята около слънцето. 
 <br/><br/>
-Это несоответствие требует корректировки календаря путём добавления 
-високосного дня раз в четыре года — так называемого дня Бехти, 
-который добавляется 
-в конце шестого месяца. Однако эта корректировка недостаточна, поскольку
-календарь опережает астрономический год не ровно на сутки
+Това несъответствие налага корекция на календара с добавяне на 
+високосен ден веднъж на четири години- така нареченият ден Бехти, 
+който се добавя 
+в края на 6<sup>-тия</sup> месец. Тази корекция обаче не е 
+достатъчна защото избързването на календара не е точно с един ден 
 (24 часа), а 
-на 23 часа, 15 минут и 2 секунды. Поэтому после добавления 
-после добавления високосного дня календарь начинает отставать. 
+с 23 часа, 15 минути и 2 секунди. Така след добавянето на 
+високосният ден календарът започва да изостава. 
 <br/><br/>
-Это требует системы дополнительных корректировок. Данная система делит 
-календарь на периоды, как показано ниже.<br/>
-<h4><a name="4g">Четырёхлетний период</a></h4>
-Раз в четыре года к календарному году добавляется 
-дополнительный день Бехти в конце шестого месяца.
-Годы, в которые добавляется високосный день Бехти, будем называть 
-високосными, а годы без дополнительного високосного дня — 
-невисокосными.<br/><br/>
+Това налага система от допълнителни корекции. Тази система разделя 
+календара на периоди, както е показано по долу.<br/>
+<h4><a name="4g">Четиригодишeн период</a></h4>
+Веднъж на четири години в календарната година се добавя 
+допълнителният ден Бехти в края на 6-тия месец.
+Годините в които имаме добавен високосен ден Бехти, ще наричаме 
+високосни години, а тези при които нямаме високосен ден - 
+невисокосни.<br/><br/>
 <table>
    <tr>
     <td class="calendartable" style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-           Первый невисокосный<br/>год
+          Първа Невисокосна<br/>година
     </td>
     <td class="calendartable" style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-           Второй невисокосный<br/>год
+          Втора Невисокосна<br/>година
     </td>
     <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-           Третий невисокосный<br/>год
+          Трета Невисокосна<br/>година
     </td>
     <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-           Четвёртый ВИСОКОСНЫЙ<br/>год
+          Четвърта ВИСОКОСНА<br/>година
     </td>
    </tr>
 </table>
-<h4><a name="12g">Двенадцатилетний период</a></h4>
-Три четырёхлетних периода образуют один двенадцатилетний период. 
-Этот период не связан с календарной коррекцией, однако он 
-особен тем, что каждому году двенадцатилетнего цикла
-соответствует определённое животное, поэтому цикл называют животным.
-Разные исследователи предлагают разную последовательность животных и разное начальное
-животное. Названия животных также являются предметом споров. Вот несколько примеров:
+<h4><a name="12g">Дванайсет годишен период</a></h4>
+Три четиригодишни периода образуват един 12 годишен период. 
+Този период не се характеризира с календарна корекция но е 
+особен с това че на всяка година от 12 годишният цикъл е 
+съпоставено животно - затова и цикълът се нарича животински. 
+Различните изследователи приемат различен ред на животните, както и различно начално 
+животно. Спорни са също и имената на животните. Ето някои примери:
 <br/>
 <br/>
 <table style="border-collapse: collapse">
   <tr>
      <!-- <td class="calendartdrightseparator" rowspan="3">&nbsp;</td> -->
      <td class="calendartable" style="border-width: 0px;">&nbsp;</td>
-     <td class="calendartable" colspan="6" style="text-align: center">По версии</td>
+     <td class="calendartable" colspan="6" style="text-align: center">Според</td>
   </tr>
   <tr>
      <td class="calendartable" style="border-width: 0px;">&nbsp;</td>
-      <td class="calendartable" colspan="6" style="text-align: center">По версии</td>
-      <td class="calendartable" colspan="6" style="text-align: center">Георгия Крастева</td>
-      <td class="calendartable" colspan="6" style="text-align: center">Йордана Вылчева</td>
-      <td class="calendartable" colspan="6" style="text-align: center">Петра Добрева</td>
+     <td class="calendartable" style="text-align: center; background-color: rgba(255, 70, 70, 0.4);" colspan="2">Георги Кръстев</td>
+     <td class="calendartable" style="text-align: center; background-color: rgba(200, 200, 200, 0.5)" colspan="2">Йордан Вълчев</td>
+     <td class="calendartable" style="text-align: center; background-color: rgba(70, 70, 255, 0.4);" colspan="2">Петър Добрев</td>
+  </tr>
   <tr>
      <td class="calendartable" style="border-width: 0px;">&nbsp;</td>
-     <td class="calendartable" style="text-align: left; font-weight: bold; background-color: rgba(255, 70, 70, 0.4);">Животное</td>
-     <td class="calendartable" style="text-align: left; font-weight: bold; background-color: rgba(255, 70, 70, 0.4);">Название</td>
-     <td class="calendartable" style="text-align: left; font-weight: bold; background-color: rgba(200, 200, 200, 0.5)">Животное</td>
-     <td class="calendartable" style="text-align: left; font-weight: bold; background-color: rgba(200, 200, 200, 0.5)">Название</td>
-     <td class="calendartable" style="text-align: left; font-weight: bold; background-color: rgba(70, 70, 255, 0.4);">Животное</td>
-     <td class="calendartable" style="text-align: left; font-weight: bold; background-color: rgba(70, 70, 255, 0.4);">Название</td>
+     <td class="calendartable" style="text-align: left; font-weight: bold; background-color: rgba(255, 70, 70, 0.4);">животно</td>
+     <td class="calendartable" style="text-align: left; font-weight: bold; background-color: rgba(255, 70, 70, 0.4);">имена</td>
+     <td class="calendartable" style="text-align: left; font-weight: bold; background-color: rgba(200, 200, 200, 0.5)">животно</td>
+     <td class="calendartable" style="text-align: left; font-weight: bold; background-color: rgba(200, 200, 200, 0.5)">имена</td>
+     <td class="calendartable" style="text-align: left; font-weight: bold; background-color: rgba(70, 70, 255, 0.4);">животно</td>
+     <td class="calendartable" style="text-align: left; font-weight: bold; background-color: rgba(70, 70, 255, 0.4);">имена</td>
   </tr>
   <tr>
      <td class="calendartable" style="border-width: 0px;font-family: animals; font-size: 20px; color: black">P<!-- Pig --></td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Свинья</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Свиня</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Докс</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Свинья</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">докс, док, свинья</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Свиня</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">докс, док, прасе</td>
      <td class="calendartable" style="text-align: left; border-width: 0px;"></td>
      <td class="calendartable" style="text-align: left; border-width: 0px;"></td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="border-width: 0px;font-family: animals; font-size: 20px; color: black">&#81;<!-- Maus --></td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Мышь</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Мишка</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Каран</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Мышь</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">сомор, шы́шы</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Мышь</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Мишка</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">сомор, шъши</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Мишка</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Сомор</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="border-width: 0px;font-family: animals; font-size: 20px; color: black">&#89;<!-- Caw  --></td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Бык</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Вол</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Шегор</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Бык</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Вол</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">шегор, куврат, буза, бусман</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Бык</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Вол</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Шегор</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="border-width: 0px;font-family: animals; font-size: 20px; color: black">&#121;<!-- Bars --></td>
      <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Барс</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Барс</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Тигр</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">барс, парс, барс</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Баръс</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Тигър</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">барс, паръс, баръс</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">-</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">-</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="border-width: 0px;font-family: animals; font-size: 20px; color: black">&#114;<!-- Rabbit --></td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Заяц</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Заек</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Дван</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Заяц</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Заек</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">дванш</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Заяц</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Заек</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Дван</td>
   </tr>
   <tr class="calendartable">
@@ -1180,56 +1183,56 @@
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="border-width: 0px;font-family: animals; font-size: 20px; color: black">&#119;<!--Snake--></td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Змея</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Змия</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);"></td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Змея</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">дилом, делян, Аттила</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Змея</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Змия</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">дилом, делян, аттила</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Змия</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Дилом</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="border-width: 0px;font-family: animals; font-size: 20px; color: black">&#104;<!-- Horse--></td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Лошадь</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Кон</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Таг</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Лошадь</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Кон</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">тек, таг, тих, алаша</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Лошадь</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Кон</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Теку</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="border-width: 0px;font-family: animals; font-size: 20px; color: black">&#113;<!-- Monkey --></td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Обезьяна</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Маймуна</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Писин</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Обезьяна</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Маймуна</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">песин, писин</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">-</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">-</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="border-width: 0px;font-family: animals; font-size: 20px; color: black">&#88;<!-- Ram--></td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Баран</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Овен</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);"></td>
      <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Коч</td>
-суръх, север, расате
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">суръх, север, расате</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">-</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">-</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="border-width: 0px;font-family: animals; font-size: 20px; color: black">&#117;<!-- Cock--></td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Петух</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Петел</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Тох</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Петух</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Петел</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">тох, тах</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Петух</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Петел</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Тох</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="border-width: 0px;font-family: animals; font-size: 20px; color: black">&#73;<!-- Dog--></td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Собака</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Куче</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(255, 70, 70, 0.4);">Етх</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Собака</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">Куче</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(200, 200, 200, 0.5)">етх</td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Собака</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Куче</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Етх</td>
   </tr>
   <tr>
@@ -1238,35 +1241,35 @@
      <td class="calendartable" style="text-align: left; border-width: 0px;"></td>
      <td class="calendartable" style="text-align: left; border-width: 0px;"></td>
      <td class="calendartable" style="text-align: left; border-width: 0px;"></td>
-     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Кабан</td>
+     <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Глиган</td>
      <td class="calendartable" style="text-align: left; background-color: rgba(70, 70, 255, 0.4);">Дохс</td>
   </tr>
 </table>
 <br/>
-Каждый двенадцатилетний период был либо мужским, либо женским. В мужском периоде 
-все годы соответствовали животным мужского пола, а в женском периоде 
-годы соответствовали животным 
-женского пола. 
-
-Мужские и женские двенадцатилетние периоды чередовались последовательно 
-.
+Всеки 12 годишен период е бил или мъжки или женски. При мъжки период - 
+всички години в рамките на този период са били мъжки - 
+съответствали са на животни от мъжки пол. При женски период - 
+годините в рамките на периода са съответствали на животни от 
+женски пол.
+Дванадесетгодишните периоди са се редували последователно - мъжки 
+и женски.
 <br/><br/> 
-<h4><a name="60g">Шестидесятилетний период (звёздный день)</a></h4>
-Период в 60 лет, то есть пять двенадцатилетних или пятнадцать четырёхлетних 
-циклов, условно назван Йорданом Вылчевым «звёздным днём».
-Поскольку 60-летний цикл кратен четырём, он обычно заканчивается високосным 
-годом. Такой звёздный день будем называть високосным звёздным днём. <br/>
+<h4><a name="60g">Шейсет годишен период (звезден ден)</a></h4>
+Периодът от 60 години или 5 дванайсетгодишни цикъла или 15 четиригодишни 
+цикъла е условно наречен от Йордан Вълчев - звезден ден.
+Тъй като 60 годишният цикъл е кратен на 4, то той по принцип завършва на високосна 
+година. Такъв звезден ден ще наричаме високосен звезден ден. <br/>
 <br/>
-В некоторых случаях для корректировки календаря високосный день 
-последнего года 60-летнего звёздного дня необходимо исключить. В таком случае 
-звёздный день будем называть невисокосным.<br/><br/>
+В определени случаи, заради корекцията на календара, се налага високосният ден на 
+последната година от 60 годишния звезден ден да бъде отнета - в такъв случай ще 
+наричаме звездният ден - невисокосен звезден ден.<br/><br/>
 <table>
 <tr>
   <td style="text-align: center;">
-      ВИСОКОСНЫЙ ЗВЁЗДНЫЙ ДЕНЬ
+      ВИСОКОСЕН ЗВЕЗДЕН ДЕН
   </td>
   <td style="text-align: center;">
-      НЕВИСОКОСНЫЙ ЗВЁЗДНЫЙ ДЕНЬ
+      НЕВИСОКОСЕН ЗВЕЗДЕН ДЕН
   </td>
 </tr>
 <tr>
@@ -1274,19 +1277,19 @@
      <table border="0" style="margin: 10px; border: 10px;">
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #333333; color: white;" rowspan="12">
-                <div class="calendarvertical coloryears" style="color: white">Ч Ё Р Н Ы Й</div>
+                <div class="calendarvertical coloryears" style="color: white">Ч Е Р Н О</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #333333; color: white;" rowspan="12">
-                <div class="calendarvertical l2years" style="color: white">12-летний цикл 1.</div>
+                <div class="calendarvertical l2years" style="color: white">12 годишен цикъл 1.</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #333333; color: white;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 1</div>
+                <div class="calendarvertical fouryears">4 год. 1</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
                 &#x2116; 1. 
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1294,7 +1297,7 @@
                 &#x2116; 2. 
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1302,7 +1305,7 @@
                 &#x2116; 3. 
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1312,18 +1315,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: black; color: white; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #333333; color: white;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 2</div>
+                <div class="calendarvertical fouryears">4 год. 2</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
                 &#x2116; 5.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1331,7 +1334,7 @@
                 &#x2116; 6.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1339,7 +1342,7 @@
                 &#x2116; 7.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1349,18 +1352,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: black; color: white; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #333333; color: white;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 3</div>
+                <div class="calendarvertical fouryears">4 год. 3</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
                 &#x2116; 9.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1368,7 +1371,7 @@
                 &#x2116; 10;
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1376,7 +1379,7 @@
                 &#x2116; 11;
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1386,24 +1389,24 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: black; color: white; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FF7777;" rowspan="12">
-                <div class="calendarvertical coloryears">К Р А С Н Ы Й</div>
+                <div class="calendarvertical coloryears">Ч Е Р В Е Н О</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FF7777;" rowspan="12">
-                <div class="calendarvertical l2years">12-летний цикл 2.</div>
+                <div class="calendarvertical l2years">12 годишен цикъл 2.</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FF7777" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 4</div>
+                <div class="calendarvertical fouryears">4 год. 4</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
                 &#x2116; 13.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1411,7 +1414,7 @@
                 &#x2116; 14.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1419,7 +1422,7 @@
                 &#x2116; 15.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1429,18 +1432,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: red; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FF7777;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 5</div>
+                <div class="calendarvertical fouryears">4 год. 5</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
                 &#x2116; 17.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1448,7 +1451,7 @@
                 &#x2116; 18.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1456,7 +1459,7 @@
                 &#x2116; 19.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1466,18 +1469,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: red; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FF7777;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 6</div>
+                <div class="calendarvertical fouryears">4 год. 6</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
                 &#x2116; 21.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1485,7 +1488,7 @@
                 &#x2116; 22.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1493,7 +1496,7 @@
                 &#x2116; 23.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1503,24 +1506,24 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: red; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FFFF77;" rowspan="12">
-                <div class="calendarvertical coloryears">Ж Ё Л Т Ы Й</div>
+                <div class="calendarvertical coloryears">Ж Ъ Л Т О</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FFFF77;" rowspan="12">
-                <div class="calendarvertical l2years">12-летний цикл 3.</div>
+                <div class="calendarvertical l2years">12 годишен цикъл 3.</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FFFF77;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 7</div>
+                <div class="calendarvertical fouryears">4 год. 7</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
                 &#x2116; 25.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1528,7 +1531,7 @@
                 &#x2116; 26.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1536,7 +1539,7 @@
                 &#x2116; 27.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1546,18 +1549,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: yellow; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FFFF77;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 8</div>
+                <div class="calendarvertical fouryears">4 год. 8</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
                 &#x2116; 29.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1565,7 +1568,7 @@
                 &#x2116; 30.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1573,7 +1576,7 @@
                 &#x2116; 31.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1583,18 +1586,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: yellow; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FFFF77;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 9</div>
+                <div class="calendarvertical fouryears">4 год. 9</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
                 &#x2116; 33.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1602,7 +1605,7 @@
                 &#x2116; 34.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1610,7 +1613,7 @@
                 &#x2116; 35.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1620,24 +1623,24 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: yellow; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: lightblue;" rowspan="12">
-                <div class="calendarvertical coloryears">С И Н И Й</div>
+                <div class="calendarvertical coloryears">С И Н Ь О</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: lightblue;" rowspan="12">
-                <div class="calendarvertical l2years">12-летний цикл 4.</div>
+                <div class="calendarvertical l2years">12 годишен цикъл 4.</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: lightblue;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 10</div>
+                <div class="calendarvertical fouryears">4 год. 10</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
                 &#x2116; 37.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1645,7 +1648,7 @@
                 &#x2116; 38.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1653,7 +1656,7 @@
                 &#x2116; 39.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1663,18 +1666,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: blue; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: lightblue;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 11</div>
+                <div class="calendarvertical fouryears">4 год. 11</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
                 &#x2116; 41.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1682,7 +1685,7 @@
                 &#x2116; 42.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1690,7 +1693,7 @@
                 &#x2116; 43.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1700,18 +1703,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: blue; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: lightblue;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 12</div>
+                <div class="calendarvertical fouryears">4 год. 12</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
                 &#x2116; 45.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1719,7 +1722,7 @@
                 &#x2116; 46.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1727,7 +1730,7 @@
                 &#x2116; 47.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1737,24 +1740,24 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: blue; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #DDDDDD;" rowspan="12">
-                <div class="calendarvertical coloryears">Б Е Л Ы Й</div>
+                <div class="calendarvertical coloryears">Б Я Л О</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #DDDDDD;" rowspan="12">
-                <div class="calendarvertical l2years">12-летний цикл 5.</div>
+                <div class="calendarvertical l2years">12 годишен цикъл 5.</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #DDDDDD;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 13</div>
+                <div class="calendarvertical fouryears">4 год. 13</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD">
                 &#x2116; 49.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1762,7 +1765,7 @@
                 &#x2116; 50.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1770,7 +1773,7 @@
                 &#x2116; 51.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1780,18 +1783,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: white; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #DDDDDD;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 14</div>
+                <div class="calendarvertical fouryears">4 год. 14</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
                 &#x2116; 53.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1799,7 +1802,7 @@
                 &#x2116; 54.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1807,7 +1810,7 @@
                 &#x2116; 55.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1817,18 +1820,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: white; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #DDDDDD;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 15</div>
+                <div class="calendarvertical fouryears">4 год. 15</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
                 &#x2116; 57.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1836,7 +1839,7 @@
                 &#x2116; 58.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1844,7 +1847,7 @@
                 &#x2116; 59.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1854,7 +1857,7 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: white; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
      </table>
@@ -1864,19 +1867,19 @@
      <table border="0" style="margin: 10px; border: 10px;">
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #333333; color: white;" rowspan="12">
-                <div class="calendarvertical coloryears" style="color: white">Ч Ё Р Н Ы Й</div>
+                <div class="calendarvertical coloryears" style="color: white">Ч Е Р Н О</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #333333; color: white;" rowspan="12">
-                <div class="calendarvertical l2years" style="color: white">12-летний цикл 1.</div>
+                <div class="calendarvertical l2years" style="color: white">12 годишен цикъл 1.</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #333333; color: white;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 1</div>
+                <div class="calendarvertical fouryears">4 год. 1</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
                 &#x2116; 1. 
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1884,7 +1887,7 @@
                 &#x2116; 2. 
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1892,7 +1895,7 @@
                 &#x2116; 3. 
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1902,18 +1905,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: black; color: white; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #333333; color: white;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 2</div>
+                <div class="calendarvertical fouryears">4 год. 2</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
                 &#x2116; 5.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1921,7 +1924,7 @@
                 &#x2116; 6.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1929,7 +1932,7 @@
                 &#x2116; 7.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1939,18 +1942,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: black; color: white; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #333333; color: white;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 3</div>
+                <div class="calendarvertical fouryears">4 год. 3</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
                 &#x2116; 9.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1958,7 +1961,7 @@
                 &#x2116; 10;
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1966,7 +1969,7 @@
                 &#x2116; 11;
              </td>
              <td class="calendartable" style="text-align: center; background-color: #333333; color: white;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -1976,24 +1979,24 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: black; color: white; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FF7777;" rowspan="12">
-                <div class="calendarvertical coloryears">К Р А С Н Ы Й</div>
+                <div class="calendarvertical coloryears">Ч Е Р В Е Н О</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FF7777;" rowspan="12">
-                <div class="calendarvertical l2years">12-летний цикл 2.</div>
+                <div class="calendarvertical l2years">12 годишен цикъл 2.</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FF7777" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 4</div>
+                <div class="calendarvertical fouryears">4 год. 4</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
                 &#x2116; 13.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2001,7 +2004,7 @@
                 &#x2116; 14.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2009,7 +2012,7 @@
                 &#x2116; 15.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2019,18 +2022,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: red; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FF7777;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 5</div>
+                <div class="calendarvertical fouryears">4 год. 5</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
                 &#x2116; 17.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2038,7 +2041,7 @@
                 &#x2116; 18.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2046,7 +2049,7 @@
                 &#x2116; 19.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2056,18 +2059,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: red; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FF7777;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 6</div>
+                <div class="calendarvertical fouryears">4 год. 6</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
                 &#x2116; 21.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2075,7 +2078,7 @@
                 &#x2116; 22.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2083,7 +2086,7 @@
                 &#x2116; 23.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FF7777;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2093,24 +2096,24 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: red; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FFFF77;" rowspan="12">
-                <div class="calendarvertical coloryears">Ж Ё Л Т Ы Й</div>
+                <div class="calendarvertical coloryears">Ж Ъ Л Т О</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FFFF77;" rowspan="12">
-                <div class="calendarvertical l2years">12-летний цикл 3.</div>
+                <div class="calendarvertical l2years">12 годишен цикъл 3.</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FFFF77;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 7</div>
+                <div class="calendarvertical fouryears">4 год. 7</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
                 &#x2116; 25.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2118,7 +2121,7 @@
                 &#x2116; 26.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2126,7 +2129,7 @@
                 &#x2116; 27.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2136,18 +2139,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: yellow; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FFFF77;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 8</div>
+                <div class="calendarvertical fouryears">4 год. 8</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
                 &#x2116; 29.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2155,7 +2158,7 @@
                 &#x2116; 30.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2163,7 +2166,7 @@
                 &#x2116; 31.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2173,18 +2176,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: yellow; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #FFFF77;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 9</div>
+                <div class="calendarvertical fouryears">4 год. 9</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
                 &#x2116; 33.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2192,7 +2195,7 @@
                 &#x2116; 34.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2200,7 +2203,7 @@
                 &#x2116; 35.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #FFFF77;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2210,24 +2213,24 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: yellow; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: lightblue;" rowspan="12">
-                <div class="calendarvertical coloryears">С И Н И Й</div>
+                <div class="calendarvertical coloryears">С И Н Ь О</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: lightblue;" rowspan="12">
-                <div class="calendarvertical l2years">12-летний цикл 4.</div>
+                <div class="calendarvertical l2years">12 годишен цикъл 4.</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: lightblue;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 10</div>
+                <div class="calendarvertical fouryears">4 год. 10</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
                 &#x2116; 37.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2235,7 +2238,7 @@
                 &#x2116; 38.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2243,7 +2246,7 @@
                 &#x2116; 39.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2253,18 +2256,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: blue; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: lightblue;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 11</div>
+                <div class="calendarvertical fouryears">4 год. 11</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
                 &#x2116; 41.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2272,7 +2275,7 @@
                 &#x2116; 42.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2280,7 +2283,7 @@
                 &#x2116; 43.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2290,18 +2293,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: blue; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: lightblue;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 12</div>
+                <div class="calendarvertical fouryears">4 год. 12</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
                 &#x2116; 45.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2309,7 +2312,7 @@
                 &#x2116; 46.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2317,7 +2320,7 @@
                 &#x2116; 47.
              </td>
              <td class="calendartable" style="text-align: center; background-color: lightblue;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2327,24 +2330,24 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: blue; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #DDDDDD;" rowspan="12">
-                <div class="calendarvertical coloryears">Б Е Л Ы Й</div>
+                <div class="calendarvertical coloryears">Б Я Л О</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #DDDDDD;" rowspan="12">
-                <div class="calendarvertical l2years">12-летний цикл 5.</div>
+                <div class="calendarvertical l2years">12 годишен цикъл 5.</div>
              </td>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #DDDDDD;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 13</div>
+                <div class="calendarvertical fouryears">4 год. 13</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD">
                 &#x2116; 49.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2352,7 +2355,7 @@
                 &#x2116; 50.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2360,7 +2363,7 @@
                 &#x2116; 51.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2370,18 +2373,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: white; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #DDDDDD;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 14</div>
+                <div class="calendarvertical fouryears">4 год. 14</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
                 &#x2116; 53.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2389,7 +2392,7 @@
                 &#x2116; 54.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2397,7 +2400,7 @@
                 &#x2116; 55.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2407,18 +2410,18 @@
              </td>
              <td class="calendartable" 
                  style="text-align: center; background-color: white; font-weight: bold;">
-                Високосный год
+                Високосна година
              </td>
           </tr>
           <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: #DDDDDD;" rowspan="4">
-                <div class="calendarvertical fouryears">4-й год 15</div>
+                <div class="calendarvertical fouryears">4 год. 15</div>
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
                 &#x2116; 57.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2426,7 +2429,7 @@
                 &#x2116; 58.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2434,7 +2437,7 @@
                 &#x2116; 59.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
           <tr>
@@ -2442,7 +2445,7 @@
                 &#x2116; 60.
              </td>
              <td class="calendartable" style="text-align: center; background-color: #DDDDDD;">
-                Невисокосный год
+                Невисокосна година
              </td>
           </tr>
      </table>
@@ -2450,68 +2453,70 @@
 </tr>
 </table>
 <br/>
-Единственное различие между високосным и невисокосным звёздным днём заключается в последнем, 60-м, году: в високосном звёздном дне он високосный, а в невисокосном — нет. <br/>
-Каждому двенадцатилетнему периоду сопоставлены стихия, соответствующие ей цвет и направление. Всего стихий пять: 
+Единствената разлика между високосният звезден ден и невисокосният 
+звезден ден е в последната 60<sup>-та</sup> година. При високосния звезден ден - 
+тя е високосна, а при невисокосния, не е. <br/>
+На всеки от 12 годишните периоди е присвоен по един елемент и съответните му цвят и посока. Петте елемента са: 
 <br/><br/>
 <table style="border-collapse: collapse; margin-left: 20px;">
   <tr>
      <td class="calendartdrightseparator">&nbsp;</td>
-     <td class="calendartable" style="text-align: center">СТИХИЯ</td>
-     <td class="calendartable" style="text-align: center">ЦВЕТ</td>
-     <td class="calendartable" style="text-align: center">НАПРАВЛЕНИЕ</td>
+     <td class="calendartable" style="text-align: center">ЕЛЕМЕНТ</td>
+     <td class="calendartable" style="text-align: center">ЦВЯТ</td>
+     <td class="calendartable" style="text-align: center">ПОСОКА</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="text-align: left; background-color: black; color: white;">1.</td>
      <td class="calendartable" style="text-align: left; background-color: black; color: white;">ВОДА</td>
-     <td class="calendartable" style="text-align: left; background-color: black; color: white;">ЧЁРНЫЙ</td>
-     <td class="calendartable" style="text-align: left; background-color: black; color: white;">ЦЕНТР</td>
+     <td class="calendartable" style="text-align: left; background-color: black; color: white;">ЧЕРНО</td>
+     <td class="calendartable" style="text-align: left; background-color: black; color: white;">ЦЕНТЪР</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="text-align: left; background-color: red;">2.</td>
-     <td class="calendartable" style="text-align: left; background-color: red;">ОГОНЬ</td>
-     <td class="calendartable" style="text-align: left; background-color: red;">КРАСНЫЙ</td>
+     <td class="calendartable" style="text-align: left; background-color: red;">ОГЪН</td>
+     <td class="calendartable" style="text-align: left; background-color: red;">ЧЕРВЕНО</td>
      <td class="calendartable" style="text-align: left; background-color: red;">ЮГ</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="text-align: left; background-color: yellow;">3.</td>
-     <td class="calendartable" style="text-align: left; background-color: yellow;">ЗЕМЛЯ</td>
-     <td class="calendartable" style="text-align: left; background-color: yellow;">ЖЁЛТЫЙ</td>
+     <td class="calendartable" style="text-align: left; background-color: yellow;">ЗЕМЯ</td>
+     <td class="calendartable" style="text-align: left; background-color: yellow;">ЖЪЛТО</td>
      <td class="calendartable" style="text-align: left; background-color: yellow;">ЗАПАД</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="text-align: left; background-color: blue;">4.</td>
-     <td class="calendartable" style="text-align: left; background-color: blue;">ДЕРЕВО</td>
-     <td class="calendartable" style="text-align: left; background-color: blue;">СИНИЙ</td>
+     <td class="calendartable" style="text-align: left; background-color: blue;">ДЪРВО</td>
+     <td class="calendartable" style="text-align: left; background-color: blue;">СИНЬО</td>
      <td class="calendartable" style="text-align: left; background-color: blue;">СЕВЕР</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="text-align: left; background-color: white;">5.</td>
-     <td class="calendartable" style="text-align: left; background-color: white;">МЕТАЛЛ</td>
-     <td class="calendartable" style="text-align: left; background-color: white;">БЕЛЫЙ</td>
-     <td class="calendartable" style="text-align: left; background-color: white;">ВОСТОК</td>
+     <td class="calendartable" style="text-align: left; background-color: white;">МЕТАЛ</td>
+     <td class="calendartable" style="text-align: left; background-color: white;">БЯЛО</td>
+     <td class="calendartable" style="text-align: left; background-color: white;">ИЗТОК</td>
   </tr>
 </table>
 <br/>
-Каждый из пяти двенадцатилетних периодов, составляющих звёздный день, бывает мужским или женским; они чередуются. <br/> 
-Звёздный день, начинающийся с мужского двенадцатилетнего периода, будем называть мужским, а начинающийся с женского — женским. 
-В течение двух последовательных звёздных дней (120 лет) встречаются все возможные сочетания стихии, пола и животного. 
-Поэтому сочетание стихии, пола и животного можно использовать для датировки в пределах 120-летнего периода. 
+Всеки от 5-те 12-годишни периода, които изграждат звездния ден е или мъжки или женски, като се редуват последователно. <br/> 
+Звезден ден, който започва с мъжки 12-годишен период ще наричаме мъжки, а такъв, който започва с женски 12-годишен период ще наричаме женски. 
+В рамките на два последователни звездни дена (120 години) се срещат всички възможни комбинации на елемент, пол и животно. 
+Така комбинацията от елемент, пол и животно може да се използва за датировка в рамките на 120 годишен период. 
 <br/><br/>
 <table style="border-collapse: collapse; margin-left: 20px;">
   <tr>
      <td class="calendartdrightseparator">&nbsp;</td>
      <td class="calendartdrightseparator">&nbsp;</td>
-     <td class="calendartable" style="text-align: left;">СТИХИЯ</td>
+     <td class="calendartable" style="text-align: left;">ЕЛЕМЕНТ</td>
      <td class="calendartable" style="text-align: left;">ПОЛ</td>
-     <td class="calendartable" style="text-align: left;" colspan="12">ГОДЫ</td>
+     <td class="calendartable" style="text-align: left;" colspan="12">ГОДИНИ</td>
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="vertical-align: bottom;" rowspan="5">
-        <div class="calendarvertical starday">М. звёздный день</div>
+        <div class="calendarvertical starday">М. Зв. Ден</div>
      </td>
      <td class="calendartable" style="text-align: right; background-color: black; color: white;">I.</td>
      <td class="calendartable" style="text-align: left; background-color: black; color: white;">ВОДА</td>
-     <td class="calendartable" style="text-align: left; background-color: black; color: white;">МУЖСКОЙ</td>
+     <td class="calendartable" style="text-align: left; background-color: black; color: white;">МЪЖКИ</td>
      <td class="calendartable" style="text-align: right; background-color: black; color: white;">1</td>
      <td class="calendartable" style="text-align: right; background-color: black; color: white;">2</td>
      <td class="calendartable" style="text-align: right; background-color: black; color: white;">3</td>
@@ -2527,8 +2532,8 @@
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="text-align: right; background-color: red;">II.</td>
-     <td class="calendartable" style="text-align: left; background-color: red;">ОГОНЬ</td>
-     <td class="calendartable" style="text-align: left; background-color: red;">ЖЕНСКИЙ</td>
+     <td class="calendartable" style="text-align: left; background-color: red;">ОГЪН</td>
+     <td class="calendartable" style="text-align: left; background-color: red;">ЖЕНСКИ</td>
      <td class="calendartable" style="text-align: right; background-color: red;">13</td>
      <td class="calendartable" style="text-align: right; background-color: red;">14</td>
      <td class="calendartable" style="text-align: right; background-color: red;">15</td>
@@ -2544,8 +2549,8 @@
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="text-align: right; background-color: yellow;">III.</td>
-     <td class="calendartable" style="text-align: left; background-color: yellow;">ЗЕМЛЯ</td>
-     <td class="calendartable" style="text-align: left; background-color: yellow;">МУЖСКОЙ</td>
+     <td class="calendartable" style="text-align: left; background-color: yellow;">ЗЕМЯ</td>
+     <td class="calendartable" style="text-align: left; background-color: yellow;">МЪЖКИ</td>
      <td class="calendartable" style="text-align: right; background-color: yellow;">25</td>
      <td class="calendartable" style="text-align: right; background-color: yellow;">26</td>
      <td class="calendartable" style="text-align: right; background-color: yellow;">27</td>
@@ -2561,8 +2566,8 @@
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="text-align: right; background-color: blue;">IV.</td>
-     <td class="calendartable" style="text-align: left; background-color: blue;">ДЕРЕВО</td>
-     <td class="calendartable" style="text-align: left; background-color: blue;">ЖЕНСКИЙ</td>
+     <td class="calendartable" style="text-align: left; background-color: blue;">ДЪРВО</td>
+     <td class="calendartable" style="text-align: left; background-color: blue;">ЖЕНСКИ</td>
      <td class="calendartable" style="text-align: right; background-color: blue;">37</td>
      <td class="calendartable" style="text-align: right; background-color: blue;">38</td>
      <td class="calendartable" style="text-align: right; background-color: blue;">39</td>
@@ -2578,8 +2583,8 @@
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="text-align: right; background-color: white;">V.</td>
-     <td class="calendartable" style="text-align: left; background-color: white;">МЕТАЛЛ</td>
-     <td class="calendartable" style="text-align: left; background-color: white;">МУЖСКОЙ</td>
+     <td class="calendartable" style="text-align: left; background-color: white;">МЕТАЛ</td>
+     <td class="calendartable" style="text-align: left; background-color: white;">МЪЖКИ</td>
      <td class="calendartable" style="text-align: right; background-color: white;">49</td>
      <td class="calendartable" style="text-align: right; background-color: white;">50</td>
      <td class="calendartable" style="text-align: right; background-color: white;">51</td>
@@ -2595,11 +2600,11 @@
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="vertical-align: bottom;" rowspan="5">
-        <div class="calendarvertical starday">Ж. звёздный день</div>
+        <div class="calendarvertical starday">Ж. Зв. Ден</div>
      </td>
      <td class="calendartable" style="text-align: right; background-color: black; color: white;">VI.</td>
      <td class="calendartable" style="text-align: left; background-color: black; color: white;">ВОДА</td>
-     <td class="calendartable" style="text-align: left; background-color: black; color: white;">ЖЕНСКИЙ</td>
+     <td class="calendartable" style="text-align: left; background-color: black; color: white;">ЖЕНСКИ</td>
      <td class="calendartable" style="text-align: right; background-color: black; color: white;">61</td>
      <td class="calendartable" style="text-align: right; background-color: black; color: white;">62</td>
      <td class="calendartable" style="text-align: right; background-color: black; color: white;">63</td>
@@ -2615,8 +2620,8 @@
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="text-align: right; background-color: red;">VII.</td>
-     <td class="calendartable" style="text-align: left; background-color: red;">ОГОНЬ</td>
-     <td class="calendartable" style="text-align: left; background-color: red;">МУЖСКОЙ</td>
+     <td class="calendartable" style="text-align: left; background-color: red;">ОГЪН</td>
+     <td class="calendartable" style="text-align: left; background-color: red;">МЪЖКИ</td>
      <td class="calendartable" style="text-align: right; background-color: red;">73</td>
      <td class="calendartable" style="text-align: right; background-color: red;">74</td>
      <td class="calendartable" style="text-align: right; background-color: red;">75</td>
@@ -2632,8 +2637,8 @@
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="text-align: right; background-color: yellow;">VIII.</td>
-     <td class="calendartable" style="text-align: left; background-color: yellow;">ЗЕМЛЯ</td>
-     <td class="calendartable" style="text-align: left; background-color: yellow;">ЖЕНСКИЙ</td>
+     <td class="calendartable" style="text-align: left; background-color: yellow;">ЗЕМЯ</td>
+     <td class="calendartable" style="text-align: left; background-color: yellow;">ЖЕНСКИ</td>
      <td class="calendartable" style="text-align: right; background-color: yellow;">85</td>
      <td class="calendartable" style="text-align: right; background-color: yellow;">86</td>
      <td class="calendartable" style="text-align: right; background-color: yellow;">87</td>
@@ -2649,8 +2654,8 @@
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="text-align: right; background-color: blue;">IX.</td>
-     <td class="calendartable" style="text-align: left; background-color: blue;">ДЕРЕВО</td>
-     <td class="calendartable" style="text-align: left; background-color: blue;">МУЖСКОЙ</td>
+     <td class="calendartable" style="text-align: left; background-color: blue;">ДЪРВО</td>
+     <td class="calendartable" style="text-align: left; background-color: blue;">МЪЖКИ</td>
      <td class="calendartable" style="text-align: right; background-color: blue;">97</td>
      <td class="calendartable" style="text-align: right; background-color: blue;">98</td>
      <td class="calendartable" style="text-align: right; background-color: blue;">99</td>
@@ -2666,8 +2671,8 @@
   </tr>
   <tr class="calendartable">
      <td class="calendartable" style="text-align: right; background-color: white;">X.</td>
-     <td class="calendartable" style="text-align: left; background-color: white;">МЕТАЛЛ</td>
-     <td class="calendartable" style="text-align: left; background-color: white;">ЖЕНСКИЙ</td>
+     <td class="calendartable" style="text-align: left; background-color: white;">МЕТАЛ</td>
+     <td class="calendartable" style="text-align: left; background-color: white;">ЖЕНСКИ</td>
      <td class="calendartable" style="text-align: right; background-color: white;">109</td>
      <td class="calendartable" style="text-align: right; background-color: white;">110</td>
      <td class="calendartable" style="text-align: right; background-color: white;">111</td>
@@ -2684,11 +2689,11 @@
 </table>
 <br/>
 <br/>
-<h4><a name="420g">Четырёхсотдвадцатилетний период (звёздная неделя)</a></h4>
-Объединив семь звёздных дней (каждый продолжительностью 60 земных лет), получаем период в 420 лет, который называем звёздной неделей.
-В каждой неделе первый, третий и пятый звёздные дни — невисокосные, а второй, четвёртый и шестой — високосные.
-Седьмой звёздный день обычно также високосный, но при необходимости дополнительной корректировки календаря он заменяется невисокосным.
-Звёздную неделю, в которой последний звёздный день невисокосный, будем называть невисокосной, а неделю, в которой последний звёздный день високосный, — високосной:<br/><br/>
+<h4><a name="420g">Четиристотин и двайсет годишен период (звездна седмица)</a></h4>
+Като групираме 7 звездни дена (всеки от по 60 земни години) получаваме един период от 420 години, който наричаме звездна седмица.
+Във всяка седмица - първият, третият и петият звезден ден са невисокосни, а втори, четвърти и шести са високосни.
+Седмият звезден ден по принцип е също високосен, но при нужда от допълнителна корекция на календара се заменя с невисокосен.
+Звездна седмица при която последният звезден ден е невисокосен, ще наричаме невисокосна звездна седмица, а такава при която последният звезден ден е високосен, ще наричаме високосна:<br/><br/>
 
 <table>
 <tr>
@@ -2700,26 +2705,26 @@
              </td>
              <td class="calendartable" style="vertical-align: bottom;">
                  <div class="calendarvertical god">
-                     лет
+                    год. 
                  </div>
              </td>
              <td class="calendartable" style="vertical-align: bottom;">
                  <div class="calendarvertical dni">
-                     дней
+                    дни 
                  </div>
              </td>
           </tr>
           <tr>
              <td class="calendartable" style="vertical-align: bottom; border-width: 0px; padding-right: 12px;" rowspan="7">
                  <div class="calendarvertical starweek">
-                    Високосная звёздная неделя
+                    Високос. Зв. Седмица
                  </div>
              </td>
              <td class="calendartable">
                 1. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосный звёздный день
+                Невисокосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2733,7 +2738,7 @@
                 2. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный день
+                Високосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2747,7 +2752,7 @@
                 3. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосный звёздный день
+                Невисокосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2761,7 +2766,7 @@
                 4. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный день
+                Високосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2775,7 +2780,7 @@
                 5. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосный звёздный день
+                Невисокосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2789,7 +2794,7 @@
                 6. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный день
+                Високосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2803,7 +2808,7 @@
                 7. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный день
+                Високосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2814,7 +2819,7 @@
           </tr>
           <tr>
              <td class="calendartable" style="border-width: 0px;" colspan="3">
-                Итого: 
+                общо: 
              </td>
              <td class="calendartable">
                 420 
@@ -2845,14 +2850,14 @@
           <tr>
              <td class="calendartable" style="vertical-align: bottom; border-width: 0px; padding-left: 12px; padding-right: 12px;" rowspan="7">
                  <div class="calendarvertical starweek">
-                    Невисокосная звёздная неделя
+                    Невисок. Зв. Седмица
                  </div>
              </td>
              <td class="calendartable">
                 1. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосный звёздный день
+                Невисокосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2866,7 +2871,7 @@
                 2. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный день
+                Високосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2880,7 +2885,7 @@
                 3. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосный звёздный день
+                Невисокосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2894,7 +2899,7 @@
                 4. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный день
+                Високосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2908,7 +2913,7 @@
                 5. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосный звёздный день
+                Невисокосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2922,7 +2927,7 @@
                 6. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный день
+                Високосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2936,7 +2941,7 @@
                 7. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосный звёздный день
+                Невисокосен звезден ден
              </td>
              <td class="calendartable">
                 60 
@@ -2947,7 +2952,7 @@
           </tr>
           <tr>
              <td class="calendartable" style="border-width: 0px;" colspan="3">
-                Итого: 
+                общо: 
              </td>
              <td class="calendartable">
                 420 
@@ -2961,21 +2966,21 @@
 </tr>
 </table>
 <br/>
-Некоторые исследователи называют первый звёздный день «звёздным понедельником», второй — «звёздным вторником» и т. д., другие же начинают со «звёздного воскресенья». 
-В любом случае все подобные названия условны. В таблице выше они обозначены просто числами от 1 до 7.<br/>
-Каждая звёздная неделя состоит из 420 земных лет. Разница между високосной и невисокосной звёздной неделей заключается лишь в том, что високосная неделя заканчивается високосным звёздным днём, а значит, 60-летний звёздный день завершается високосным годом.
-Напротив, невисокосная звёздная неделя заканчивается невисокосным звёздным днём, а значит, 60-летний звёздный день завершается невисокосным годом. 
+Някои изследователи наричат първият звезден ден - &#xab;звезден понеделник&#xbb;, вторият - &#xab;звезден вторник&#xbb; и т.н., а други започват от &#xab;звездна неделя&#xbb;. 
+При всички положения обаче всяко подобно наименование има условен характер. В таблицата по-горе сме ги означили просто с номерата от 1 до 7.<br/>
+Всяка звездна седмица се състои от 420 земни години. Разликата между високосна и невисокосна звездна седмица е само в това, че високосната седмица завършва на високосен звезден ден, което от своя страна означава че 60 годишният звезден ден завършва на високосна година.
+Обратно, невисокосната звездна седмица завършва на невисокосен звезден ден, което от своя страна означава, че 60 годишният звезден ден завършва на невисокосна година. 
 <br/>
 <br/>
-<h4><a name="1680g">Звёздный месяц</a></h4>
-Подобно земным неделям, каждые четыре звёздные недели объединяются в один звёздный месяц. Таким образом, звёздный месяц равен 1 680 земным
-годам. Звёздный месяц также может быть «високосным» или «невисокосным». Ниже показана его структура в обоих случаях.
+<h4><a name="1680g">Звезден месец</a></h4>
+Подобно на земните седмици, всеки четири звездни седмици са групирани в един звезден месец. Така един звезден месец се равнява на 1 680 земни 
+години. Звездният месец също може да е &#xab;високосен&#xbb; или &#xab;невисокосен&#xbb;. Ето каква е неговата структура в двата случая.
 <br/>
 <br/>
 <table>
   <tr>
-  <td style="text-align: center;">ВИСОКОСНЫЙ ЗВЁЗДНЫЙ МЕСЯЦ</td>
-  <td style="text-align: center;">НЕВИСОКОСНЫЙ ЗВЁЗДНЫЙ МЕСЯЦ</td>
+  <td style="text-align: center;">ВИСОКОСЕН ЗВЕЗДЕН МЕСЕЦ</td>
+  <td style="text-align: center;">НЕВИСОКОСЕН ЗВЕЗДЕН МЕСЕЦ</td>
   </tr>
   <td style="text-align: center;">
      <table border="0" style="margin: 10px; border: 10px; border-collapse: collapse;">
@@ -2983,7 +2988,7 @@
             <td class="calendartdrightseparator">&nbsp;
             </td>
             <td class="calendartable" style="text-align: center; vertical-align: middle;" colspan="7">
-                 Порядковый номер звёздного дня в звёздном месяце
+                 Пореден &#x2116; на зв. ден от зв. месец
             </td>
              <td class="calendartable" style="vertical-align: bottom;">
                  <div class="calendarvertical god">
@@ -2998,7 +3003,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable">
-                Високосная звёздная неделя
+                Високосна зв. седмица
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                 1 
@@ -3030,7 +3035,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable" style="background-color: yellow;">
-                <nobr>Невисокосная звёздная неделя</nobr>
+                <nobr>Невисокосна зв. седмица</nobr>
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                 8 
@@ -3062,7 +3067,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable">
-                Високосная звёздная неделя
+                Високосна зв. седмица
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                 15 
@@ -3094,7 +3099,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable">
-                Високосная звёздная неделя
+                Високосна зв. седмица
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                22 
@@ -3126,7 +3131,7 @@
           </tr>
           <tr>
              <td class="calendartdrightseparator" style="text-align: right;" colspan="8">
-                Итого: 
+                общо: 
              </td>
              <td class="calendartable" style="padding-left: 12px;">
                 <nobr>1 680</nobr> 
@@ -3143,7 +3148,7 @@
             <td class="calendartdrightseparator">&nbsp;
             </td>
             <td class="calendartable" style="text-align: center; vertical-align: middle;" colspan="7">
-                 Порядковый номер звёздного дня в звёздном месяце
+                 Пореден &#x2116; на зв. ден от зв. месец
             </td>
              <td class="calendartable" style="vertical-align: bottom;">
                  <div class="calendarvertical god">
@@ -3158,7 +3163,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable">
-                Високосная звёздная неделя
+                Високосна зв. седмица
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                 1 
@@ -3190,7 +3195,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable" style="background-color: yellow;">
-                <nobr>Невисокосная звёздная неделя</nobr>
+                <nobr>Невисокосна зв. седмица</nobr>
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                 8 
@@ -3222,7 +3227,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable">
-                Високосная звёздная неделя
+                Високосна зв. седмица
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                 15 
@@ -3254,7 +3259,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable" style="background-color: yellow;">
-                <nobr>Невисокосная звёздная неделя</nobr>
+                <nobr>Невисокосна зв. седмица</nobr>
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                22 
@@ -3286,7 +3291,7 @@
           </tr>
           <tr>
              <td class="calendartdrightseparator" style="text-align: right;" colspan="8">
-                Итого: 
+                общо: 
              </td>
              <td class="calendartable" style="padding-left: 12px;">
                 <nobr>1 680</nobr> 
@@ -3301,9 +3306,9 @@
 </table>
 <br/>
 <br/>
-<h4><a name="20160g">Звёздный год</a></h4>
-Двенадцать звёздных месяцев образуют так называемый звёздный год. Звёздный год составляет ровно <nobr>20 160</nobr> земных лет.
-Шестой месяц звёздного года всегда невисокосный. Остальные звёздные месяцы, кроме последнего, всегда високосные. Последний звёздный месяц обычно високосный, но может быть невисокосным, если требуется дополнительная корректировка календаря. Когда это происходит, см. в описании звёздной эпохи.
+<h4><a name="20160g">Звездна година</a></h4>
+Дванайсет звездни месеца образуват една така наречена звездна година. Звездната година се състои от точно <nobr>20 160</nobr> земни години.
+Месец шести от звездната година е винаги невисокосен. Останалите звездни месеци без последния са винаги високосни. Последния звезден месец е по принцип високосен но може да бъде невисокосен ако е нужна допълнителна корекция на календара. Кога се случва това виж в описанието на звездна епоха.
 
 <br/>
 <br/>
@@ -3311,19 +3316,19 @@
 <table border="0" style="margin: 10px; border: 10px;">
    <tr>
        <td colspan="3" style="text-align: center; font-weight: bold;">
-            СТРУКТУРА ВИСОКОСНОГО ЗВЁЗДНОГО ГОДА<br/><br/>
+            СТРУКТУРА НА ВИСОКОСНАТА ЗВЕЗДНА ГОДИНА<br/><br/>
        </td>
    </tr>
    <tr>
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 1.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 1.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3367,12 +3372,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 2.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 2.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3416,12 +3421,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 3.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 3.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3467,12 +3472,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 4.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 4.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3516,12 +3521,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 5.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 5.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3566,16 +3571,16 @@
            <table class="calendartable">
          <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: yellow;" rowspan="6">
-                       <div class="calendarvertical starmonth">Невисокосный</div></td>
+                       <div class="calendarvertical starmonth">Невисокосен</div></td>
              <td class="calendartable" 
                               colspan="7" 
                               style="text-align: center; font-weight: bold; background-color: yellow;">
-                       Звёздный месяц 6.
+                       Звезден Месец 6.
                    </td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold; background-color: yellow;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3621,12 +3626,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 7.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 7.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3670,12 +3675,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 8.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 8.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3719,12 +3724,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 9.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 9.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3770,12 +3775,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 10.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 10.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3819,12 +3824,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 11.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 11.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3868,12 +3873,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 12.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 12.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3922,19 +3927,19 @@
 <table border="0" style="margin: 10px; border: 10px;">
    <tr>
        <td colspan="3" style="text-align: center; font-weight: bold;">
-            СТРУКТУРА НЕВИСОКОСНОГО ЗВЁЗДНОГО ГОДА<br/><br/>
+            СТРУКТУРА НА НЕВИСОКОСНАТА ЗВЕЗДНА ГОДИНА<br/><br/>
        </td>
    </tr>
    <tr>
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 1.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 1.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3978,12 +3983,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 2.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 2.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4027,12 +4032,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 3.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 3.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4078,12 +4083,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 4.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 4.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4127,12 +4132,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 5.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 5.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4177,16 +4182,16 @@
            <table class="calendartable">
          <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: yellow;" rowspan="6">
-                       <div class="calendarvertical starmonth">Невисокосный</div></td>
+                       <div class="calendarvertical starmonth">Невисокосен</div></td>
              <td class="calendartable" 
                               colspan="7" 
                               style="text-align: center; font-weight: bold; background-color: yellow;">
-                       Звёздный месяц 6.
+                       Звезден Месец 6.
                    </td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold; background-color: yellow;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4232,12 +4237,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 7.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 7.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4281,12 +4286,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 8.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 8.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4330,12 +4335,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 9.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 9.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4381,12 +4386,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 10.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 10.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4430,12 +4435,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 11.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 11.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4480,16 +4485,16 @@
            <table class="calendartable">
          <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: yellow;" rowspan="6">
-                       <div class="calendarvertical starmonth">Невисокосный</div></td>
+                       <div class="calendarvertical starmonth">Невисокосен</div></td>
              <td class="calendartable" 
                               colspan="7" 
                               style="text-align: center; font-weight: bold; background-color: yellow;">
-                       Звёздный месяц 12.
+                       Звезден Месец 12.
                    </td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold; background-color: yellow;">
-                       Порядковый номер звёздного дня
+                       Пореден &#x2116; на зв. ден
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4533,24 +4538,24 @@
    </tr>
 </table>
 <br/><br/>
-Каждый звёздный год состоит из 48 звёздных недель, то есть ровно из 336 звёздных дней (каждый звёздный день равен 60 земным годам). 
-Таким образом, каждый звёздный год равен <nobr>20 160</nobr> земным годам. В високосном звёздном году всегда насчитывается ровно 
-<nobr>7 363 283</nobr> (семь миллионов триста шестьдесят три тысячи двести восемьдесят три) земных дня, а в невисокосном звёздном году — ровно <nobr>7 363 282</nobr> земных дня. 
+Всяка звездна година се състои от 48 звездни седмици. Това се равнява точно на 336 звездни дена (всеки звезден ден от по 60 земни години). 
+Така всяка звездна година се състои от <nobr>20 160</nobr> земни години. В рамките на една високосна звездна година винаги има точно 
+<nobr>7 363 283</nobr> (седем милиона, триста шейсет и три хиляди, двеста осемдесет и три) земни дена, а в рамките на една невисокосна звездна година винаги има точно <nobr>7 363 282</nobr> земни дена. 
 <br/>
 <br/>
-<h4><a name="80640g">Период из четырёх звёздных лет</a></h4>
-Звёздные годы, как и земные, объединяются в четвёрки. Обычно только второй звёздный год является невисокосным, а первый, третий и четвёртый — високосными. Однако при необходимости корректировки календаря все четыре года могут быть високосными.
-Когда это происходит, см. в разделе о звёздной эпохе.
-Каждая четвёрка звёздных лет составляет ровно <nobr>80 640</nobr> земных лет. <br/>
-Обычная невисокосная четвёрка (когда второй звёздный год невисокосный, а остальные звёздные годы високосные) состоит из
+<h4><a name="80640g">Период от четири звездни години</a></h4>
+Звездните години подобно на земните години са групирани в четворки. По принцип само втората звездна година е невисокосна, а останалите - първа, трета и четвърта са високосни. При нужда от корекция на календара обаче, и четирите години са високосни. 
+Кога се случва това вижте в раздела за звездна епоха.
+Всяка четворка от звездни години се състои точно от <nobr>80 640</nobr> земни години. <br/>
+Обичайната невисокосна четворка (когато втората звездна година е невисокосна, а останалите звездни години са високосни) се състои от 
 <nobr>29 453 131</nobr>
-земных дней, а високосная (когда все четыре звёздных года високосные из-за необходимости корректировки) — из <nobr>29 453 132</nobr> земных дней.
+земни дена, а високосната (когато и четирите звездни години са високосни, поради нужда от корекция) се състои от <nobr>29 453 132</nobr> земни дена.
 <br/>
 <br/>
 <table>
 <tr>
-   <td style="text-align: center;">НЕВИСОКОСНЫЙ ПЕРИОД ИЗ <br/>4 ЗВЁЗДНЫХ ЛЕТ <br/>(80 640 ЗЕМНЫХ ЛЕТ)</td>
-   <td style="text-align: center;">ВИСОКОСНЫЙ ПЕРИОД ИЗ <br/>4 ЗВЁЗДНЫХ ЛЕТ <br/>(80 640 ЗЕМНЫХ ЛЕТ)</td>
+  <td style="text-align: center;">НЕВИСОКОСЕН ПЕРИОД ОТ <br/>4 ЗВЕЗДНИ ГОДИНИ <br/>(80 640 ЗЕМНИ ГОД.)</td>
+  <td style="text-align: center;">ВИСОКОСЕН ПЕРИОД ОТ <br/>4 ЗВЕЗДНИ ГОДИНИ <br/>(80 640 ЗЕМНИ ГОД.)</td>
 </tr>
 <tr>
   <td style="text-align: center;">
@@ -4575,7 +4580,7 @@
                 1. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный год
+                Високосна звездна година
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4589,7 +4594,7 @@
                 2. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосный звёздный год
+                Невисокосна звездна година
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4603,7 +4608,7 @@
                 3. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный год
+                Високосна звездна година
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4617,7 +4622,7 @@
                 4. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный год
+                Високосна звездна година
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4628,7 +4633,7 @@
           </tr>
           <tr>
              <td class="calendartable" style="border-width: 0px;" colspan="2">
-                Итого: 
+                общо: 
              </td>
              <td class="calendartable">
                 <nobr>80 640</nobr> 
@@ -4661,7 +4666,7 @@
                 1. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный год
+                Високосна звездна година
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4675,7 +4680,7 @@
                 2. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный год
+                Високосна звездна година
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4689,7 +4694,7 @@
                 3. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный год
+                Високосна звездна година
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4703,7 +4708,7 @@
                 4. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосный звёздный год
+                Високосна звездна година
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4714,7 +4719,7 @@
           </tr>
           <tr>
              <td class="calendartable" style="border-width: 0px;" colspan="2">
-                Итого: 
+                общо: 
              </td>
              <td class="calendartable">
                 <nobr>80 640</nobr> 
@@ -4729,17 +4734,17 @@
 </table>
 <br/>
 <br/>
-<h4><a name="10080000g">Звёздная эпоха</a></h4>
-Звёздная эпоха — последний и самый продолжительный период болгарского календаря. В ней календарная коррекция окончательно завершена, поэтому этот 
-период не имеет високосного и невисокосного вариантов. Он состоит из 125 периодов по четыре звёздных года, то есть ровно из 500 звёздных лет. 
+<h4><a name="10080000g">Звездна Епоха</a></h4>
+Звездната епоха е последният и най-голям период в българския календар. При него корекцията на календара е окончателно завършена, затова този 
+период няма високосен и невисокосен вариянт. Състои се от 125 периода от по 4 звездни години, или точно 500 звездни години. 
 <br/>
-Все периоды по четыре звёздных года являются невисокосными (то есть второй звёздный год невисокосный, а первый, третий и четвёртый 
-годы — високосные), <br/>
-за исключением<br/>
-63-й период из четырёх звёздных лет.
-Он високосный, то есть в нём все четыре звёздных года являются високосными.<br/><br/>
-Таким образом, звёздный год под номером 250 является високосным.<br/><br/>
-Звёздная эпоха состоит из <nobr>10 080 000</nobr> (десяти миллионов восьмидесяти тысяч) земных лет, или ровно <nobr>3 681 641 376</nobr> (трёх миллиардов шестисот восьмидесяти одного миллиона шестисот сорока одной тысячи трёхсот семидесяти шести) земных дней.
+Всички периоди от по 4 звездни години са невисокосни (което означава че втора звездна година е невисокосна, а първа, трета и четвърта звездни 
+години са високосни), <br/>
+освен<br/>
+63<sup>-тия</sup> период от 4 звездни години.
+Той е високосен, което означава, че при него и 4<sup>-те</sup> звездни години са високосни.<br/><br/>
+Тоест звездна година с номер 250 е високосна.<br/><br/>
+Звездната епоха се състои от <nobr>10 080 000</nobr> (десет милиона и осемдесет хиляди) земни години или точно <nobr>3 681 641 376</nobr> (три милиарда, шестстотин осемдесет и един милиона, шестстотин четирсет и една хиляди, триста седемдесет и шест) земни дена.
 <br/><br/>
 <table class="calendartable" style="margin-right: 10px; padding-right: 10px;">
    <tr>
@@ -4899,7 +4904,7 @@
    <tr>
       <td class="e4syl_2" colspan="4">63</td>    
       <td colspan="46" rowspan="2" style="text-align: left; padding-left: 12px;">
-63-й четырёхлетний звёздный период — единственный в звёздной эре, в котором все четыре звёздных года являются високосными.  
+63<sup>-то</sup> звездно четиригодие е единственото в звездната ера при което и четирите звездни години са високосни звездни години.  
        </td>    
    </tr>
    <tr>
