@@ -2689,11 +2689,13 @@
 </table>
 <br/>
 <br/>
-<h4><a name="420g">Четиристотин и двайсет годишен период (звездна седмица)</a></h4>
-Като групираме 7 звездни дена (всеки от по 60 земни години) получаваме един период от 420 години, който наричаме звездна седмица.
-Във всяка седмица - първият, третият и петият звезден ден са невисокосни, а втори, четвърти и шести са високосни.
-Седмият звезден ден по принцип е също високосен, но при нужда от допълнителна корекция на календара се заменя с невисокосен.
-Звездна седмица при която последният звезден ден е невисокосен, ще наричаме невисокосна звездна седмица, а такава при която последният звезден ден е високосен, ще наричаме високосна:<br/><br/>
+<h4><a name="420g">Четырёхсотдвадцатилетний период (звёздная неделя)</a></h4>
+Группируя 7 звёздных дней (каждый по 60 земных лет), мы получаем период в 420 лет, который называем звёздной неделей.
+В каждой неделе первый, третий и пятый звёздные дни являются невисокосными, а второй, четвёртый и шестой — високосными.
+Седьмой звёздный день, как правило, также является високосным, 
+но при необходимости дополнительной календарной коррекции заменяется невисокосным.
+Звёздную неделю, в которой последний звёздный день является невисокосным, будем называть невисокосной звёздной неделей, 
+а ту, в которой последний звёздный день является високосным, — високосной:<br/><br/>
 
 <table>
 <tr>
@@ -2717,14 +2719,14 @@
           <tr>
              <td class="calendartable" style="vertical-align: bottom; border-width: 0px; padding-right: 12px;" rowspan="7">
                  <div class="calendarvertical starweek">
-                    Високос. Зв. Седмица
+                    Високос. Зв. Неделя
                  </div>
              </td>
              <td class="calendartable">
                 1. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосен звезден ден
+                Невисокосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2738,7 +2740,7 @@
                 2. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосен звезден ден
+                Високосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2752,7 +2754,7 @@
                 3. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосен звезден ден
+                Невисокосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2766,7 +2768,7 @@
                 4. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосен звезден ден
+                Високосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2780,7 +2782,7 @@
                 5. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосен звезден ден
+                Невисокосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2794,7 +2796,7 @@
                 6. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосен звезден ден
+                Високосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2808,7 +2810,7 @@
                 7. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосен звезден ден
+                Високосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2850,14 +2852,14 @@
           <tr>
              <td class="calendartable" style="vertical-align: bottom; border-width: 0px; padding-left: 12px; padding-right: 12px;" rowspan="7">
                  <div class="calendarvertical starweek">
-                    Невисок. Зв. Седмица
+                    Невисок. Зв. Неделя
                  </div>
              </td>
              <td class="calendartable">
                 1. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосен звезден ден
+                Невисокосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2871,7 +2873,7 @@
                 2. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосен звезден ден
+                Високосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2885,7 +2887,7 @@
                 3. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосен звезден ден
+                Невисокосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2899,7 +2901,7 @@
                 4. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосен звезден ден
+                Високосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2913,7 +2915,7 @@
                 5. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосен звезден ден
+                Невисокосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2927,7 +2929,7 @@
                 6. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосен звезден ден
+                Високосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2941,7 +2943,7 @@
                 7. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосен звезден ден
+                Невисокосный звёздный день
              </td>
              <td class="calendartable">
                 60 
@@ -2966,21 +2968,28 @@
 </tr>
 </table>
 <br/>
-Някои изследователи наричат първият звезден ден - &#xab;звезден понеделник&#xbb;, вторият - &#xab;звезден вторник&#xbb; и т.н., а други започват от &#xab;звездна неделя&#xbb;. 
-При всички положения обаче всяко подобно наименование има условен характер. В таблицата по-горе сме ги означили просто с номерата от 1 до 7.<br/>
-Всяка звездна седмица се състои от 420 земни години. Разликата между високосна и невисокосна звездна седмица е само в това, че високосната седмица завършва на високосен звезден ден, което от своя страна означава че 60 годишният звезден ден завършва на високосна година.
-Обратно, невисокосната звездна седмица завършва на невисокосен звезден ден, което от своя страна означава, че 60 годишният звезден ден завършва на невисокосна година. 
+Некоторые исследователи называют первый звёздный день &#xab;звёздным понедельником&#xbb;, второй — &#xab;звёздным вторником&#xbb; 
+и так далее, а другие начинают отсчёт со &#xab;звёздного воскресенья&#xbb;.
+В любом случае все подобные наименования носят условный характер. В приведённой выше таблице мы обозначили их просто номерами от 1 до 7.<br/>
+Каждая звёздная неделя состоит из 420 земных лет. 
+Разница между високосной и невисокосной звёздной неделей заключается лишь в том, 
+что високосная неделя заканчивается високосным звёздным днём, а это, 
+в свою очередь, означает, что 60-летний звёздный день заканчивается високосным годом.
+И наоборот, невисокосная звёздная неделя заканчивается невисокосным звёздным днём, 
+а это, в свою очередь, означает, что 60-летний звёздный день заканчивается невисокосным годом.
 <br/>
 <br/>
-<h4><a name="1680g">Звезден месец</a></h4>
-Подобно на земните седмици, всеки четири звездни седмици са групирани в един звезден месец. Така един звезден месец се равнява на 1 680 земни 
-години. Звездният месец също може да е &#xab;високосен&#xbb; или &#xab;невисокосен&#xbb;. Ето каква е неговата структура в двата случая.
+<h4><a name="1680g">Звёздный месяц</a></h4>
+Подобно земным неделям, каждые четыре звёздные недели объединяются в один звёздный месяц. 
+Таким образом, один звёздный месяц равен 1 680 земным годам. 
+Звёздный месяц также может быть &#xab;високосным&#xbb; или &#xab;невисокосным&#xbb;.
+ Вот какова его структура в обоих случаях.
 <br/>
 <br/>
 <table>
   <tr>
-  <td style="text-align: center;">ВИСОКОСЕН ЗВЕЗДЕН МЕСЕЦ</td>
-  <td style="text-align: center;">НЕВИСОКОСЕН ЗВЕЗДЕН МЕСЕЦ</td>
+  <td style="text-align: center;">ВИСОКОСНЫЙ ЗВЁЗДНЫЙ МЕСЯЦ</td>
+  <td style="text-align: center;">НЕВИСОКОСНЫЙ ЗВЁЗДНЫЙ МЕСЯЦ</td>
   </tr>
   <td style="text-align: center;">
      <table border="0" style="margin: 10px; border: 10px; border-collapse: collapse;">
@@ -2988,7 +2997,7 @@
             <td class="calendartdrightseparator">&nbsp;
             </td>
             <td class="calendartable" style="text-align: center; vertical-align: middle;" colspan="7">
-                 Пореден &#x2116; на зв. ден от зв. месец
+                 Порядковый &#x2116; зв. дня в зв. месяце
             </td>
              <td class="calendartable" style="vertical-align: bottom;">
                  <div class="calendarvertical god">
@@ -3003,7 +3012,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable">
-                Високосна зв. седмица
+                Високосная зв. неделя
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                 1 
@@ -3035,7 +3044,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable" style="background-color: yellow;">
-                <nobr>Невисокосна зв. седмица</nobr>
+                <nobr>Невисокосная зв. неделя</nobr>
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                 8 
@@ -3067,7 +3076,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable">
-                Високосна зв. седмица
+                Високосная зв. неделя
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                 15 
@@ -3099,7 +3108,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable">
-                Високосна зв. седмица
+                Високосная зв. неделя
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                22 
@@ -3148,7 +3157,7 @@
             <td class="calendartdrightseparator">&nbsp;
             </td>
             <td class="calendartable" style="text-align: center; vertical-align: middle;" colspan="7">
-                 Пореден &#x2116; на зв. ден от зв. месец
+                 Порядковый &#x2116; зв. дня в зв. месяце
             </td>
              <td class="calendartable" style="vertical-align: bottom;">
                  <div class="calendarvertical god">
@@ -3163,7 +3172,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable">
-                Високосна зв. седмица
+                Високосная зв. неделя
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                 1 
@@ -3195,7 +3204,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable" style="background-color: yellow;">
-                <nobr>Невисокосна зв. седмица</nobr>
+                <nobr>Невисокосная зв. неделя</nobr>
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                 8 
@@ -3227,7 +3236,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable">
-                Високосна зв. седмица
+                Високосная зв. неделя
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                 15 
@@ -3259,7 +3268,7 @@
           </tr>
           <tr class="calendartable">
              <td class="calendartable" style="background-color: yellow;">
-                <nobr>Невисокосна зв. седмица</nobr>
+                <nobr>Невисокосная зв. неделя</nobr>
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: right; font-weight: normal">
                22 
@@ -3306,29 +3315,34 @@
 </table>
 <br/>
 <br/>
-<h4><a name="20160g">Звездна година</a></h4>
-Дванайсет звездни месеца образуват една така наречена звездна година. Звездната година се състои от точно <nobr>20 160</nobr> земни години.
-Месец шести от звездната година е винаги невисокосен. Останалите звездни месеци без последния са винаги високосни. Последния звезден месец е по принцип високосен но може да бъде невисокосен ако е нужна допълнителна корекция на календара. Кога се случва това виж в описанието на звездна епоха.
-
+<h4><a name="20160g">Звёздный год</a></h4>
+Двенадцать звёздных месяцев образуют так называемый звёздный год. 
+Звёздный год состоит ровно из <nobr>20 160</nobr> земных лет.
+Шестой месяц звёздного года всегда является невисокосным. 
+Остальные звёздные месяцы, кроме последнего, 
+всегда являются високосными. 
+Последний звёздный месяц, как правило, високосный, 
+но может быть невисокосным, если требуется дополнительная календарная коррекция. 
+Когда это происходит, смотри в описании звёздной эпохи.
 <br/>
 <br/>
 
 <table border="0" style="margin: 10px; border: 10px;">
    <tr>
        <td colspan="3" style="text-align: center; font-weight: bold;">
-            СТРУКТУРА НА ВИСОКОСНАТА ЗВЕЗДНА ГОДИНА<br/><br/>
+            СТРУКТУРА ВИСОКОСНОГО ЗВЁЗДНОГО ГОДА<br/><br/>
        </td>
    </tr>
    <tr>
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 1.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 1.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3372,12 +3386,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 2.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 2.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3421,12 +3435,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 3.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 3.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3472,12 +3486,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 4.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 4.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3521,12 +3535,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 5.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 5.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3571,16 +3585,16 @@
            <table class="calendartable">
          <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: yellow;" rowspan="6">
-                       <div class="calendarvertical starmonth">Невисокосен</div></td>
+                       <div class="calendarvertical starmonth">Невисокосный</div></td>
              <td class="calendartable" 
                               colspan="7" 
                               style="text-align: center; font-weight: bold; background-color: yellow;">
-                       Звезден Месец 6.
+                       Звёздный месяц 6.
                    </td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold; background-color: yellow;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3626,12 +3640,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 7.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 7.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3675,12 +3689,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 8.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 8.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3724,12 +3738,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 9.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 9.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3775,12 +3789,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 10.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 10.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3824,12 +3838,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 11.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 11.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3873,12 +3887,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 12.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 12.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня 
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3927,19 +3941,19 @@
 <table border="0" style="margin: 10px; border: 10px;">
    <tr>
        <td colspan="3" style="text-align: center; font-weight: bold;">
-            СТРУКТУРА НА НЕВИСОКОСНАТА ЗВЕЗДНА ГОДИНА<br/><br/>
+            СТРУКТУРА НЕВИСОКОСНОГО ЗВЁЗДНОГО ГОДА<br/><br/>
        </td>
    </tr>
    <tr>
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 1.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 1.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -3983,12 +3997,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 2.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 2.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4032,12 +4046,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 3.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 3.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4083,12 +4097,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 4.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 4.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4132,12 +4146,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 5.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 5.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4182,16 +4196,16 @@
            <table class="calendartable">
          <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: yellow;" rowspan="6">
-                       <div class="calendarvertical starmonth">Невисокосен</div></td>
+                       <div class="calendarvertical starmonth">Невисокосный</div></td>
              <td class="calendartable" 
                               colspan="7" 
                               style="text-align: center; font-weight: bold; background-color: yellow;">
-                       Звезден Месец 6.
+                       Звёздный месяц 6.
                    </td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold; background-color: yellow;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4237,12 +4251,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 7.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 7.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4286,12 +4300,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 8.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 8.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4335,12 +4349,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 9.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 9.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4386,12 +4400,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 10.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 10.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4435,12 +4449,12 @@
        <td>
            <table class="calendartable">
          <tr>
-             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосен</div></td>
-             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звезден Месец 11.</td>
+             <td class="calendartable" style="vertical-align: bottom;" rowspan="6"><div class="calendarvertical starmonth">Високосный</div></td>
+             <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">Звёздный месяц 11.</td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4485,16 +4499,16 @@
            <table class="calendartable">
          <tr>
              <td class="calendartable bottomspace" style="vertical-align: bottom; background-color: yellow;" rowspan="6">
-                       <div class="calendarvertical starmonth">Невисокосен</div></td>
+                       <div class="calendarvertical starmonth">Невисокосный</div></td>
              <td class="calendartable" 
                               colspan="7" 
                               style="text-align: center; font-weight: bold; background-color: yellow;">
-                       Звезден Месец 12.
+                       Звёздный месяц 12.
                    </td>
          </tr>
          <tr>
              <td class="calendartable" colspan="7" style="text-align: center; font-weight: bold; background-color: yellow;">
-                       Пореден &#x2116; на зв. ден
+                       Порядковый &#x2116; зв. дня
                    </td>
          </tr>
          <tr class="calendartable">
@@ -4538,24 +4552,27 @@
    </tr>
 </table>
 <br/><br/>
-Всяка звездна година се състои от 48 звездни седмици. Това се равнява точно на 336 звездни дена (всеки звезден ден от по 60 земни години). 
-Така всяка звездна година се състои от <nobr>20 160</nobr> земни години. В рамките на една високосна звездна година винаги има точно 
-<nobr>7 363 283</nobr> (седем милиона, триста шейсет и три хиляди, двеста осемдесет и три) земни дена, а в рамките на една невисокосна звездна година винаги има точно <nobr>7 363 282</nobr> земни дена. 
+Каждый звёздный год состоит из 48 звёздных недель. Это равняется ровно 336 звёздным дням (каждый звёздный день составляет 60 земных лет).
+Таким образом, каждый звёздный год состоит из <nobr>20 160</nobr> земных лет. В течение одного високосного звёздного года всегда насчитывается 
+ровно <nobr>7 363 283</nobr> (семь миллионов триста шестьдесят три тысячи двести восемьдесят три) земных дня, 
+а в течение одного невисокосного звёздного года — ровно <nobr>7 363 282</nobr> земных дня.
 <br/>
 <br/>
-<h4><a name="80640g">Период от четири звездни години</a></h4>
-Звездните години подобно на земните години са групирани в четворки. По принцип само втората звездна година е невисокосна, а останалите - първа, трета и четвърта са високосни. При нужда от корекция на календара обаче, и четирите години са високосни. 
-Кога се случва това вижте в раздела за звездна епоха.
-Всяка четворка от звездни години се състои точно от <nobr>80 640</nobr> земни години. <br/>
-Обичайната невисокосна четворка (когато втората звездна година е невисокосна, а останалите звездни години са високосни) се състои от 
-<nobr>29 453 131</nobr>
-земни дена, а високосната (когато и четирите звездни години са високосни, поради нужда от корекция) се състои от <nobr>29 453 132</nobr> земни дена.
+<h4><a name="80640g">Период из четырёх звёздных лет</a></h4>
+Звёздные годы, подобно земным годам, группируются по четыре. 
+Как правило, только второй звёздный год является невисокосным, а остальные — первый, третий и четвёртый — високосными. 
+Однако при необходимости календарной коррекции все четыре года становятся високосными.
+Когда это происходит, смотрите в разделе о звёздной эпохе.
+Каждая четвёрка звёздных лет состоит ровно из <nobr>80 640</nobr> земных лет.
+Обычная невисокосная четвёрка (когда второй звёздный год является невисокосным, а остальные звёздные годы — високосными) 
+состоит из <nobr>29 453 131</nobr> земного дня, а високосная 
+(когда все четыре звёздных года являются високосными из-за необходимости коррекции) — из <nobr>29 453 132</nobr> земных дней.
 <br/>
 <br/>
 <table>
 <tr>
-  <td style="text-align: center;">НЕВИСОКОСЕН ПЕРИОД ОТ <br/>4 ЗВЕЗДНИ ГОДИНИ <br/>(80 640 ЗЕМНИ ГОД.)</td>
-  <td style="text-align: center;">ВИСОКОСЕН ПЕРИОД ОТ <br/>4 ЗВЕЗДНИ ГОДИНИ <br/>(80 640 ЗЕМНИ ГОД.)</td>
+  <td style="text-align: center;">НЕВИСОКОСНЫЙ ПЕРИОД ИЗ <br/>4 ЗВЁЗДНЫХ ЛЕТ <br/>(80 640 ЗЕМНЫХ ЛЕТ)</td>
+  <td style="text-align: center;">ВИСОКОСНЫЙ ПЕРИОД ИЗ <br/>4 ЗВЁЗДНЫХ ЛЕТ <br/>(80 640 ЗЕМНЫХ ЛЕТ)</td>
 </tr>
 <tr>
   <td style="text-align: center;">
@@ -4580,7 +4597,7 @@
                 1. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосна звездна година
+                Високосный звёздный год
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4594,7 +4611,7 @@
                 2. 
              </td>
              <td class="calendartable"  style="background-color: rgba(200, 200, 200, 0.5); text-align: center; font-weight: normal">
-                Невисокосна звездна година
+                Невисокосный звёздный год
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4608,7 +4625,7 @@
                 3. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосна звездна година
+                Високосный звёздный год
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4622,7 +4639,7 @@
                 4. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосна звездна година
+                Високосный звёздный год
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4633,7 +4650,7 @@
           </tr>
           <tr>
              <td class="calendartable" style="border-width: 0px;" colspan="2">
-                общо: 
+                итого: 
              </td>
              <td class="calendartable">
                 <nobr>80 640</nobr> 
@@ -4666,7 +4683,7 @@
                 1. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосна звездна година
+                Високосный звёздный год
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4680,7 +4697,7 @@
                 2. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосна звездна година
+                Високосный звёздный год
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4694,7 +4711,7 @@
                 3. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосна звездна година
+                Високосный звёздный год
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4708,7 +4725,7 @@
                 4. 
              </td>
              <td class="calendartable"  style="background-color: rgba(150, 150, 150, 0.9); text-align: center; font-weight: bold">
-                Високосна звездна година
+                Високосный звёздный год
              </td>
              <td class="calendartable">
                 <nobr>20 160</nobr> 
@@ -4719,7 +4736,7 @@
           </tr>
           <tr>
              <td class="calendartable" style="border-width: 0px;" colspan="2">
-                общо: 
+                итого: 
              </td>
              <td class="calendartable">
                 <nobr>80 640</nobr> 
@@ -4734,17 +4751,25 @@
 </table>
 <br/>
 <br/>
-<h4><a name="10080000g">Звездна Епоха</a></h4>
-Звездната епоха е последният и най-голям период в българския календар. При него корекцията на календара е окончателно завършена, затова този 
-период няма високосен и невисокосен вариянт. Състои се от 125 периода от по 4 звездни години, или точно 500 звездни години. 
+<h4><a name="10080000g">Звёздная эпоха</a></h4>
+Звёздная эпоха — последний и самый большой период в болгарском календаре. 
+В нём календарная коррекция окончательно завершена, поэтому этот период не имеет високосного и невисокосного вариантов. 
+Он состоит из 125 периодов по 4 звёздных года, то есть ровно из 500 звёздных лет.
 <br/>
-Всички периоди от по 4 звездни години са невисокосни (което означава че втора звездна година е невисокосна, а първа, трета и четвърта звездни 
-години са високосни), <br/>
-освен<br/>
-63<sup>-тия</sup> период от 4 звездни години.
-Той е високосен, което означава, че при него и 4<sup>-те</sup> звездни години са високосни.<br/><br/>
-Тоест звездна година с номер 250 е високосна.<br/><br/>
-Звездната епоха се състои от <nobr>10 080 000</nobr> (десет милиона и осемдесет хиляди) земни години или точно <nobr>3 681 641 376</nobr> (три милиарда, шестстотин осемдесет и един милиона, шестстотин четирсет и една хиляди, триста седемдесет и шест) земни дена.
+Все периоды по 4 звёздных года являются невисокосными 
+(это означает, что второй звёздный год является невисокосным, 
+а первый, третий и четвёртый звёздные годы — високосными),
+<br/>
+за исключением <br/>
+63<sup>-го</sup> периода из 4 звёздных лет.
+Он является високосным, что означает, что в нём все 4 звёздных года являются високосными.<br/><br/>
+
+То есть звёздный год под номером 250 является високосным.
+
+Звёздная эпоха состоит из <nobr>10 080 000</nobr> (десяти миллионов восьмидесяти тысяч) земных лет, 
+или ровно <nobr>3 681 641 376</nobr> 
+(трёх миллиардов шестисот восьмидесяти одного миллиона шестисот сорока одной тысячи трёхсот семидесяти шести) 
+земных дней.
 <br/><br/>
 <table class="calendartable" style="margin-right: 10px; padding-right: 10px;">
    <tr>
@@ -4904,7 +4929,7 @@
    <tr>
       <td class="e4syl_2" colspan="4">63</td>    
       <td colspan="46" rowspan="2" style="text-align: left; padding-left: 12px;">
-63<sup>-то</sup> звездно четиригодие е единственото в звездната ера при което и четирите звездни години са високосни звездни години.  
+63<sup>-е</sup> вёздное четырёхлетие — единственное в звёздной эпохе, в котором все четыре звёздных года являются високосными.
        </td>    
    </tr>
    <tr>

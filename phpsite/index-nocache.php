@@ -389,7 +389,7 @@
         <div class="calendarvertical yearperiod"><?php tr('Първо Полугодие', 'First half of the year', 'Erstes Halbjahr', 'Первое Полугодие');?></div>
        </td>
        <td class="calendartable yearperiod">
-        <div class="calendarvertical yearperiod"><?php tr('Първо Тримесечие', 'First Quarter', 'Erstes Quartal', 'Первая Четверть');?></div>
+        <div class="calendarvertical yearperiod"><?php tr('Първо Тримесечие', 'First Quarter', 'Erstes Quartal', 'Первый квартал');?></div>
        </td>
        <td>
            <div class="month">
@@ -400,10 +400,10 @@
            <tr class="calendartable">
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">1<sup><?php tr('-ви','-st','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">2<sup><?php tr('-ри','-nd','-te','-ой');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ий');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">4<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">5<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ой');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">7<sup><?php tr('-ми','-th','-te','-ой');?></sup></div></td>
            </tr>
            <tr class="calendartable">
@@ -461,10 +461,10 @@
            <tr class="calendartable">
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">1<sup><?php tr('-ви','-st','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">2<sup><?php tr('-ри','-nd','-te','-ой');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ий');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">4<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">5<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ой');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">7<sup><?php tr('-ми','-th','-te','-ой');?></sup></div></td>
            </tr>
            <tr class="calendartable">
@@ -522,10 +522,10 @@
            <tr class="calendartable">
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">1<sup><?php tr('-ви','-st','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">2<sup><?php tr('-ри','-nd','-te','-ой');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ий');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">4<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">5<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ой');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">7<sup><?php tr('-ми','-th','-te','-ой');?></sup></div></td>
            </tr>
            <tr class="calendartable">
@@ -579,7 +579,7 @@
    </tr>
    <tr>
        <td class="calendartable yearperiod">
-        <div class="calendarvertical yearperiod"><?php tr('Второ Тримесечие', 'Second Quarter', 'Zweite Vierteljahr', 'Вторая Четверть');?></div>
+        <div class="calendarvertical yearperiod"><?php tr('Второ Тримесечие', 'Second Quarter', 'Zweite Vierteljahr', 'Второй квартал');?></div>
        </td>
        <td style="vertical-align: top;">
            <div class="month">
@@ -590,10 +590,10 @@
            <tr class="calendartable">
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">1<sup><?php tr('-ви','-st','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">2<sup><?php tr('-ри','-nd','-te','-ой');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ий');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">4<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">5<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ой');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">7<sup><?php tr('-ми','-th','-te','-ой');?></sup></div></td>
            </tr>
            <tr class="calendartable">
@@ -651,10 +651,10 @@
            <tr class="calendartable">
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">1<sup><?php tr('-ви','-st','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">2<sup><?php tr('-ри','-nd','-te','-ой');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ий');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">4<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">5<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ой');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">7<sup><?php tr('-ми','-th','-te','-ой');?></sup></div></td>
            </tr>
            <tr class="calendartable">
@@ -712,10 +712,10 @@
            <tr class="calendartable">
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">1<sup><?php tr('-ви','-st','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">2<sup><?php tr('-ри','-nd','-te','-ой');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ий');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">4<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">5<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ой');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">7<sup><?php tr('-ми','-th','-te','-ой');?></sup></div></td>
            </tr>
            <tr class="calendartable">
@@ -782,7 +782,7 @@ $subperiods = ( isset($periodsbg[2]) && $periodsbg[2]->getStructure() != null) ?
         <div class="calendarvertical yearperiod"><?php tr('Второ Полугодие', 'Second half of the year', 'Zweite Halbjahr', 'Второе Полугодие');?></div>
        </td>
        <td class="calendartable yearperiod">
-        <div class="calendarvertical yearperiod"><?php tr('Трето Тримесечие', 'Third Quarter', 'Dritte Vierteljahr', 'Третья Четверть');?></div>
+        <div class="calendarvertical yearperiod"><?php tr('Трето Тримесечие', 'Third Quarter', 'Dritte Vierteljahr', 'Третий квартал');?></div>
        </td>
        <td>
            <div class="month">
@@ -793,10 +793,10 @@ $subperiods = ( isset($periodsbg[2]) && $periodsbg[2]->getStructure() != null) ?
            <tr class="calendartable">
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">1<sup><?php tr('-ви','-st','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">2<sup><?php tr('-ри','-nd','-te','-ой');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ий');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">4<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">5<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ой');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">7<sup><?php tr('-ми','-th','-te','-ой');?></sup></div></td>
            </tr>
            <tr class="calendartable">
@@ -854,10 +854,10 @@ $subperiods = ( isset($periodsbg[2]) && $periodsbg[2]->getStructure() != null) ?
            <tr class="calendartable">
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">1<sup><?php tr('-ви','-st','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">2<sup><?php tr('-ри','-nd','-te','-ой');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ий');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">4<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">5<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ой');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">7<sup><?php tr('-ми','-th','-te','-ой');?></sup></div></td>
            </tr>
            <tr class="calendartable">
@@ -915,10 +915,10 @@ $subperiods = ( isset($periodsbg[2]) && $periodsbg[2]->getStructure() != null) ?
            <tr class="calendartable">
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">1<sup><?php tr('-ви','-st','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">2<sup><?php tr('-ри','-nd','-te','-ой');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ий');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">4<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">5<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ой');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">7<sup><?php tr('-ми','-th','-te','-ой');?></sup></div></td>
            </tr>
            <tr class="calendartable">
@@ -972,7 +972,7 @@ $subperiods = ( isset($periodsbg[2]) && $periodsbg[2]->getStructure() != null) ?
    </tr>
    <tr>
        <td class="calendartable yearperiod">
-        <div class="calendarvertical yearperiod"><?php tr('Четвърто Тримесечие', 'Fifth Quarter', 'Vierte Vierteljahr', 'Четвёртая Четверть');?></div>
+        <div class="calendarvertical yearperiod"><?php tr('Четвърто Тримесечие', 'Fifth Quarter', 'Vierte Vierteljahr', 'Четвёртый квартал');?></div>
        </td>
        <td style="vertical-align: top"> 
          <div class="month">
@@ -986,10 +986,10 @@ $subperiods = ( isset($periodsbg[2]) && $periodsbg[2]->getStructure() != null) ?
            <tr class="calendartable">
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">1<sup><?php tr('-ви','-st','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">2<sup><?php tr('-ри','-nd','-te','-ой');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ий');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">4<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">5<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ой');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">7<sup><?php tr('-ми','-th','-te','-ой');?></sup></div></td>
            </tr>
          <tr class="calendartable">
@@ -1051,10 +1051,10 @@ $subperiods = ( isset($periodsbg[2]) && $periodsbg[2]->getStructure() != null) ?
            <tr class="calendartable">
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">1<sup><?php tr('-ви','-st','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">2<sup><?php tr('-ри','-nd','-te','-ой');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ий');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">4<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">5<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ой');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">7<sup><?php tr('-ми','-th','-te','-ой');?></sup></div></td>
            </tr>
          <tr class="calendartable">
@@ -1112,10 +1112,10 @@ $subperiods = ( isset($periodsbg[2]) && $periodsbg[2]->getStructure() != null) ?
         <tr class="calendartable">
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">1<sup><?php tr('-ви','-st','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">2<sup><?php tr('-ри','-nd','-te','-ой');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">3<sup><?php tr('-ти','-rd','-te','-ий');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">4<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">5<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
-               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ый');?></sup></div></td>
+               <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">6<sup><?php tr('-ти','-th','-te','-ой');?></sup></div></td>
                <td class="calendarweekrow dayofweek"><div class="calendarvertical dayofweek">7<sup><?php tr('-ми','-th','-te','-ой');?></sup></div></td>
         </tr>
         <tr class="calendartable">
@@ -1367,7 +1367,7 @@ $wday = bcmod($igr, 7);
         <div class="calendarvertical yearperiod"><?php tr('Първо Полугодие', 'First half of the year', 'Erste Halbjahr', 'Первое Полугодие');?></div>
        </td>
        <td class="calendartable yearperiod">
-        <div class="calendarvertical yearperiod"><?php tr('Първо Тримесечие', 'First Quarter', 'Erste Vierteljahr', 'Первая Четверть');?></div>
+        <div class="calendarvertical yearperiod"><?php tr('Първо Тримесечие', 'First Quarter', 'Erste Vierteljahr', 'Первый квартал');?></div>
        </td>
        <td style="vertical-align: top">
          <div class="month">
@@ -1396,7 +1396,7 @@ $wday = bcmod($igr, 7);
    </tr>
    <tr>
        <td class="calendartable yearperiod">
-        <div class="calendarvertical yearperiod"><?php tr('Второ Тримесечие', 'Second Quarter', 'Zweite Vierteljahr', 'Вторая Четверть');?></div>
+        <div class="calendarvertical yearperiod"><?php tr('Второ Тримесечие', 'Second Quarter', 'Zweite Vierteljahr', 'Второй квартал');?></div>
        </td>
        <td style="vertical-align: top;">
          <div class="month">
@@ -1418,7 +1418,7 @@ $wday = bcmod($igr, 7);
         <div class="calendarvertical yearperiod"><?php tr('Второ Полугодие', 'Second half of the year', 'Zweite Halbjahr', 'Второе Полугодие');?></div>
        </td>
        <td class="calendartable yearperiod">
-        <div class="calendarvertical yearperiod"><?php tr('Трето Тримесечие', 'Third Quarter', 'Dritte Vierteljahr', 'Третья Четверть');?></div>
+        <div class="calendarvertical yearperiod"><?php tr('Трето Тримесечие', 'Third Quarter', 'Dritte Vierteljahr', 'Третий квартал');?></div>
        </td>
        <td style="vertical-align: top">
          <div class="month">
@@ -1437,7 +1437,7 @@ $wday = bcmod($igr, 7);
    </tr>
    <tr>
        <td class="calendartable yearperiod">
-        <div class="calendarvertical yearperiod"><?php tr('Четвърто Тримесечие', 'Fourth Quarter', 'Vierte Vierteljahr', 'Четвёртая Четверть');?></div>
+        <div class="calendarvertical yearperiod"><?php tr('Четвърто Тримесечие', 'Fourth Quarter', 'Vierte Vierteljahr', 'Четвёртый квартал');?></div>
        </td>
        <td style="vertical-align: top">
          <div class="month">
