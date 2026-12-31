@@ -9,7 +9,7 @@
    --> 
    <link rel="stylesheet" type="text/css" href="navigation.css" /> 
    <link rel="stylesheet" type="text/css" href="bgkalendar.css" /> 
-   <title>Българският календар</title>
+   <title>Болгарский календарь</title>
    <style>
    @font-face {
      font-family: animals;
@@ -22,35 +22,25 @@
 <p>
 <ul>
   <li><a href="#nachalo">Начало</a></li>
-  <li><a href="#godina">Структура на годината</a></li>
-  <li><a href="#cikli">Цикли за корекция на календара</a></li>
+  <li><a href="#godina">Структура года</a></li>
+  <li><a href="#cikli">Циклы коррекции календаря</a></li>
   <ul>
-     <li><a href="#4g">Четиригодишен период</a></li>
-     <li><a href="#12g">Дванадесет годишен период</a></li>
-     <li><a href="#60g">Шейсет годишен период</a></li>
-     <li><a href="#420g">Четиристотин и двайсет годишен период (звездна седмица)</a></li>
-     <li><a href="#1680g">Звезден месец</a></li>
-     <li><a href="#20160g">Звездна година</a></li>
-     <li><a href="#80640g">Период от четири звездни години</a></li>
-     <li><a href="#10080000g">Звездна епоха</a></li>
+     <li><a href="#4g">Четырёхлетний период</a></li>
+     <li><a href="#12g">Двенадцатилетний период</a></li>
+     <li><a href="#60g">Шестидесятилетний период</a></li>
+     <li><a href="#420g">Четыреста двадцатилетний период (звёздная неделя)</a></li>
+     <li><a href="#1680g">Звёздный месяц</a></li>
+     <li><a href="#20160g">Звёздный год</a></li>
+     <li><a href="#80640g">Период из четырёх звёздных лет</a></li>
+     <li><a href="#10080000g">Звёздная эпоха</a></li>
   </ul>
 </ul>
-Българският календар е календарът на древните българи 
-възстановен по писмени исторически данни 
-(<a href="iztochnici.php#imennik?lang=<?php tr('bg', 'en', 'de', 'ru');?>">Именник на 
-Българските Владетели</a>) и по народни предания и легенди. <br/>
-Съществуват изследвания на различни учени, които понякога доста 
-се различават по направените изводи.
+Болгарский календарь — это календарь древних булгар, восстановленный по письменным историческим источникам (<a href="iztochnici.php#imennik?lang=<?php tr('bg', 'en', 'de', 'ru');?>">Именник болгарских правителей</a>) и народным преданиям и легендам. <br/>
+Существуют исследования разных учёных, выводы которых порой существенно различаются.
 </p>
 
 <h3><a name="nachalo">Начало</a></h3>
-Различни изследователи приемат различна точка за начало на келендара.
-В нашият календарен модел датата, която е приета за начало на календара 
-е денят на зимното слънцестоене (21<sup>-ви</sup> Декември) през 
-5506 година преди Христа - с други думи можем да приемем, 
-че първата година от българското летоброене съвпада почти 
-напълно със 5505 година преди Христа по григорианския 
-календар<br/>
+Разные исследователи принимают разные даты начала календаря. В нашей календарной модели началом календаря считается день зимнего солнцестояния (21<sup>-е</sup> декабря) 5506 года до Рождества Христова — иными словами, можно считать, что первый год болгарского летоисчисления почти полностью совпадает с 5505 годом до Рождества Христова по григорианскому календарю<br/>
 <br/>
 <table>
    <tr>
@@ -94,12 +84,12 @@
    </tr>
    <tr>
         <td class="calendartable"  colspan="18" align="right" 
-            bgcolor="lightgray">Декември 5506<sup>-та</sup> 
-            година преди Христа
+            bgcolor="lightgray">Декабрь 5506<sup>-я</sup> 
+            год до Рождества Христова
         </td>
         <td class="calendartable" bgcolor="lightblue" 
       colspan="18">
-      Януари 5505<sup>-та</sup> година преди Христа
+      Январь 5505<sup>-я</sup> год до Рождества Христова
   </td>
    </tr>
    <tr>
@@ -143,8 +133,7 @@
        <td colspan="7">&nbsp;</td>
        <td class="calendartable" bgcolor="yellow" 
            colspan="29">
-     Първи месец от година 1<sup>-ва</sup> от българското 
-     летоброене
+     Первый месяц года 1<sup>-го</sup> болгарского летоисчисления
        </td>
    </tr>
    <tr>
@@ -155,17 +144,13 @@
         <td colspan="7">&nbsp;</td>
         <td colspan="29"class="calendartdleftseparator">
       <font color="darkblue">
-      Зимно слънцестоене (най-къс ден, най-дълга нощ)
+      Зимнее солнцестояние (самый короткий день, самая длинная ночь)
       </font>
   </td>
    </tr>
 </table>
 <br/>
-При изчисления и съпоставка с Григорианския и/или Юлианския 
-календар трябва да се има предвид че и при двата календара 
-не съществува нулева година - тоест 1<sup>-ва</sup> година 
-преди Христа е непосредствено следвана от 
-1<sup>-ва</sup> година след Христа.<br/>
+При расчётах и сопоставлении с григорианским и/или юлианским календарём следует учитывать, что в обоих календарях нет нулевого года: то есть 1<sup>-го</sup> год до Рождества Христова непосредственно сменяется 1<sup>-го</sup> годом нашей эры.<br/>
 <br/>
 <table>
    <tr>
@@ -210,48 +195,43 @@
    <tr>
         <td class="calendartable" class="calendartable" 
       colspan="18" align="right" bgcolor="lightgray">
-      Декември 1<sup>-ва</sup> година преди Христа
+      Декабрь 1<sup>-го</sup> год до Рождества Христова
   </td>
-        <td class="calendartable" bgcolor="lightblue" colspan="18">Януари 1<sup>-ва</sup> година след Христа</td>
+        <td class="calendartable" bgcolor="lightblue" colspan="18">Январь 1<sup>-го</sup> год нашей эры</td>
 
    </tr>
 </table>
 <br/>
 
-<h3><a name="godina">Структура на годината</a></h3>
-Според изследователите годината се е деляла на 12 месеца + един или два (при високосна година) служебни дена които са били извън рамките 
-на месеците. Месеците били групирани на тримесечия от по 3 месеца. В рамките на всяко всяко тримесечие първият месец имал 31 дена, а останалите два месеца по 30 дена<a href="#poyasnenie1">*</a>. Така всяко тримесечие има 91 дена или това прави 364 дена за 4-те тримесечия. В края на годината (а според някои в началото) е добавян един допълнителен ден който е извън рамките на месец и се е наричал Ени. 
-Аналог на денят Ени е днешният Игнажден, наричан също и еднажден.
-Считано заедно с денят Ени, годината има вече 365 дена. <br/>
-Подобно на Юлиянския и Грегориянския календар, веднъж на 4 години по определени правила се добавя високосен ден. Високосният ден, подобно на 
-денят Ени е извън рамките на месец и се постава след края на 6-ти месец и преди началото на 7-мия месец. Високосният ден се е наричал Бехти.
-Аналог на денят Бехти е днешният Еньовден.<br/>
+<h3><a name="godina">Структура года</a></h3>
+По мнению исследователей, год делился на 12 месяцев и один или два (в високосный год) дополнительных дня, находившихся за пределами месяцев. Месяцы объединялись в кварталы по три месяца. В каждом квартале первый месяц насчитывал 31 день, а два остальных — по 30 дней<a href="#poyasnenie1">*</a>. Таким образом, каждый квартал состоит из 91 дня, а четыре квартала — из 364 дней. В конце года (а по мнению некоторых исследователей, в начале) добавлялся ещё один день вне месяцев, называвшийся Эни. Современным аналогом дня Эни считается Игнажден, также называемый Енажден. Вместе с днём Эни год насчитывает 365 дней. <br/>
+Как и в юлианском и григорианском календарях, раз в четыре года по определённым правилам добавляется високосный день. Как и день Эни, он находится вне месяцев и помещается после шестого месяца, перед началом седьмого. Этот день назывался Бехти. Его современным аналогом считается Еньовден.<br/>
 <br/>
-В нашият модел изобразяваме условно ден Бехти като последен 31<sup>-ви</sup> ден в Шести месец само при високосна година, а ден Ени като последен 31<sup>-ви</sup> ден в Дванайсети месец.
+В нашей модели день Бехти условно показан как последний, 31-й<sup>-е</sup> день шестого месяца только в високосный год, а день Эни — как последний, 31-й<sup>-е</sup> день двенадцатого месяца.
 <br/>
 <br/>
 
 <table border="0" style="margin: 10px; border: 10px;">
    <tr>
        <td class="calendartable" style="vertical-align: bottom;" rowspan="2">
-        <div class="calendarvertical yearperiod bottomspace">Първо Полугодие</div>
+        <div class="calendarvertical yearperiod bottomspace">Первое полугодие</div>
        </td>
        <td class="calendartable" style="vertical-align: bottom;">
-        <div class="calendarvertical yearperiod bottomspace">Първо Тримесечие</div>
+        <div class="calendarvertical yearperiod bottomspace">Первый квартал</div>
        </td>
        <td>
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Месец Първи</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Первый месяц</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-е</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable">1</td>
@@ -303,16 +283,16 @@
        <td>
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Месец Втори</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Второй месяц</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-е</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable"></td>
@@ -364,16 +344,16 @@
        <td>
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Месец Трети</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Третий месяц</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-е</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable"></td>
@@ -425,21 +405,21 @@
    </tr>
    <tr>
        <td class="calendartable" style="vertical-align: bottom;">
-        <div class="calendarvertical yearperiod bottomspace">Второ Тримесечие</div>
+        <div class="calendarvertical yearperiod bottomspace">Второй квартал</div>
        </td>
        <td style="vertical-align: top;">
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Месец Четвърти</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Четвёртый месяц</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-е</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable">1</td>
@@ -491,16 +471,16 @@
        <td style="vertical-align: top;">
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Месец Пети</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Пятый месяц</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-е</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable"></td>
@@ -552,16 +532,16 @@
        <td style="vertical-align: top;">
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Месец Шести</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Шестой месяц</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-е</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable"></td>
@@ -609,31 +589,31 @@
              <td class="calendartable">30</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendartable" colspan="7">Ден Бехти</td>
+             <td class="calendartable" colspan="7">День Бехти</td>
          </tr>
      </table>
        </td>
    </tr>
    <tr>
        <td class="calendartable" style="vertical-align: bottom;" rowspan="2">
-        <div class="calendarvertical yearperiod bottomspace">Второ Полугодие</div>
+        <div class="calendarvertical yearperiod bottomspace">Второе полугодие</div>
        </td>
        <td class="calendartable" style="vertical-align: bottom;">
-        <div class="calendarvertical yearperiod bottomspace">Трето Тримесечие</div>
+        <div class="calendarvertical yearperiod bottomspace">Третий квартал</div>
        </td>
        <td>
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Месец Седми</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Седьмой месяц</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-е</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable">1</td>
@@ -685,16 +665,16 @@
        <td>
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Месец Осми</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Восьмой месяц</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-е</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable"></td>
@@ -746,16 +726,16 @@
        <td>
            <table class="calendartable">
          <tr class="calendartable">
-             <td class="calendartable" colspan="7" style="text-align: center;">Месец Девети</td>
+             <td class="calendartable" colspan="7" style="text-align: center;">Девятый месяц</td>
          </tr>
          <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-е</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
          </tr>
          <tr class="calendartable">
              <td class="calendartable"></td>
@@ -807,7 +787,7 @@
    </tr>
    <tr>
        <td class="calendartable" style="vertical-align: bottom;">
-        <div class="calendarvertical yearperiod bottomspace">Четвърто Тримесечие</div>
+        <div class="calendarvertical yearperiod bottomspace">Четвёртый квартал</div>
        </td>
        <td style="vertical-align: top">
            <table class="calendartable">
@@ -815,17 +795,17 @@
          <td class="calendartable" 
                    colspan="7" 
                    style="text-align: center;">
-                  Месец Десети
+                  Десятый месяц
                </td>
        </tr>
        <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-е</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
        </tr>
        <tr class="calendartable">
          <td class="calendartable">1</td>
@@ -880,17 +860,17 @@
          <td class="calendartable" 
                    colspan="7" 
                    style="text-align: center;">
-                 Месец Единайсети
+                 Одиннадцатый месяц
                </td>
        </tr>
        <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-е</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
        </tr>
        <tr class="calendartable">
          <td class="calendartable"></td>
@@ -945,17 +925,17 @@
         <td class="calendartable" 
                   colspan="7" 
                   style="text-align: center;">
-               Месец Дванайсети
+               Двенадцатый месяц
               </td>
       </tr>
       <tr class="calendartable">
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-ви</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-ри</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-ти</sup></div></td>
-             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-ми</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">1<sup>-е</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">2<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">3<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">4<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">5<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">6<sup>-й</sup></div></td>
+             <td class="calendarweekrow"><div class="calendarvertical dayofweek">7<sup>-й</sup></div></td>
       </tr>
       <tr class="calendartable">
         <td class="calendartable"></td>
@@ -1003,78 +983,39 @@
         <td class="calendartable">30</td>
       </tr>
       <tr class="calendartable">
-        <td class="calendartable" colspan="7">Ден Ени</td>
+        <td class="calendartable" colspan="7">День Эни</td>
       </tr>
      </table>
        </td>
    </tr>
 </table>
 
-Предполага се, че дните Ени и Бехти, не влизат и в рамките на седмица.
-Това са така наречените - дни които не се &#xab;броят&#xbb;. Без тях, останалите дни, които се броят, образуват точно кръгло 52 седмици. 
-Така че ако годината започва в понеделник, следващата година 
-ще започва също в понеделник.
-Всяка календарна дата остава фиксирана завинаги в точно 
-определен ден от седмицата. 
+Предполагается, что дни Эни и Бехти не входят в состав недели. Это так называемые дни, которые не «считаются». Без них остальные учитываемые дни образуют ровно 52 недели. Поэтому, если год начинается в понедельник, следующий год также будет начинаться в понедельник. Каждая календарная дата навсегда остаётся закреплённой за определённым днём недели. 
 <br/><br/>
-Някои изследователи предполагат, че българската седмица е 
-започвала с неделя. Основание за такова предположение е името на 
-ден сряда - със значение среда (на седмицата).<br/>
-Алтернативно предположение е че понеделник е бил считан за 
-първи ден. Основанията за подобно алтернативно предположение са 
-имената на дните 
-вторник, четвъртък и петък - със значение съответно - втори, 
-четвърти и пети. Тоест ако вторник е втори ден, то понеделник би 
-трябвало да 
-е първи.<br/>
-В нашия модел, приемаме условни имена на дните от седмицата - 
-1<sup>-ви</sup>, 2<sup>-ри</sup>, 3<sup>-ти</sup>, 
-4<sup>-ти</sup>, 5<sup>-ти</sup>, 6<sup>-ти</sup> и 
-7<sup>-ми</sup>.
+Некоторые исследователи предполагают, что болгарская неделя начиналась с воскресенья. Основанием для этого служит название дня «среда», означающее середину (недели).<br/>
+Существует и альтернативное предположение, что первым днём считался понедельник. Его обосновывают названия дней «вторник», «четверг» и «пятница», означающие соответственно второй, четвёртый и пятый дни. Следовательно, если вторник — второй день, понедельник должен быть первым.<br/>
+В нашей модели используются условные обозначения дней недели — 1<sup>-е</sup>, 2<sup>-й</sup>, 3<sup>-й</sup>, 
+4<sup>-й</sup>, 5<sup>-й</sup>, 6<sup>-й</sup> и 7<sup>-й</sup>.
 <br/><br/>
-При всички положения дните от седмицата са се разминавали с дните 
-от седмицата които отчитаме по съвременния Грегориянски 
-календар. 
-Това е така защото при съвременния календар, няма дни които не 
-се броят и не влизат в състава на седмицата. Както казахме 
-в българският календар, такива дни са Ени и Бехти.
+В любом случае дни недели не совпадали с днями недели современного григорианского календаря. Это объясняется тем, что в современном календаре нет дней, которые не учитываются и не входят в состав недели. Как уже говорилось, в болгарском календаре такими днями являются Эни и Бехти.
 <br/><br/>
-В нашият модел на българският календар сме показали дните от седмицата така както те са валидни за съвременния григориянски календар.
+В нашей модели болгарского календаря дни недели показаны так, как они соответствуют современному григорианскому календарю.
 
 
 
 <br/>
 <br/>
-<a name="poyasnenie1">* - Съществуват също хипотези че в рамките 
-на тримесечие първият и вторият месец са били с по 30 дена 
-а третият месец е имал 31 дена. Общото при всички хипотези е 
-че годината се разделя на тримесечия от по 91 дена.</a>
+<a name="poyasnenie1">* Существуют также гипотезы, согласно которым в квартале первый и второй месяцы насчитывали по 30 дней, а третий — 31 день. Общее для всех гипотез — деление года на кварталы по 91 дню.</a>
 
 <br/>
 <br/>
 <br/>
-<h3><a name="cikli">Цикли за корекция на календара</a></h3>
-Тропическата земна година - тоест времето за което Земята прави 
-една пълна обиколка около слънцето се равнява на 365,242 190 419 
-земни дена - 
-тоест 365 дни, 5 часа, 48 минути и 45,5 секунди. Така при 
-календарна година от 365 дена, календарната година избързва с 
-около четвърт ден 
-(5 часа, 48 минути и 45,5 секунди) всяка година. За 4 години 
-календарната година вече започва с приблизително 1 ден по преди 
-да е завършила обиколката на Земята около слънцето. 
+<h3><a name="cikli">Циклы коррекции календаря</a></h3>
+Тропический земной год — время, за которое Земля совершает полный оборот вокруг Солнца, — составляет 365,242 190 419 земных суток, то есть 365 дней, 5 часов, 48 минут и 45,5 секунды. Поэтому при календарном годе в 365 дней календарь ежегодно опережает примерно на четверть суток (5 часов, 48 минут и 45,5 секунды). За четыре года календарный год начинается примерно на один день раньше завершения полного оборота Земли вокруг Солнца. 
 <br/><br/>
-Това несъответствие налага корекция на календара с добавяне на 
-високосен ден веднъж на четири години- така нареченият ден Бехти, 
-който се добавя 
-в края на 6<sup>-тия</sup> месец. Тази корекция обаче не е 
-достатъчна защото избързването на календара не е точно с един ден 
-(24 часа), а 
-с 23 часа, 15 минути и 2 секунди. Така след добавянето на 
-високосният ден календарът започва да изостава. 
+Это несоответствие требует корректировки календаря путём добавления високосного дня раз в четыре года — так называемого дня Бехти, который добавляется в конце<sup>-го</sup> месяца. Однако этой корректировки недостаточно, поскольку календарь опережает не ровно на сутки (24 часа), а на 23 часа, 15 минут и 2 секунды. Поэтому после добавления високосного дня календар начинает отставать. 
 <br/><br/>
-Това налага система от допълнителни корекции. Тази система разделя 
-календара на периоди, както е показано по долу.<br/>
+Это требует системы дополнительных корректировок. Она делит календарь на периоды, как показано ниже.<br/>
 <h4><a name="4g">Четиригодишeн период</a></h4>
 Веднъж на четири години в календарната година се добавя 
 допълнителният ден Бехти в края на 6-тия месец.
@@ -2454,7 +2395,7 @@
 </table>
 <br/>
 Единствената разлика между високосният звезден ден и невисокосният 
-звезден ден е в последната 60<sup>-та</sup> година. При високосния звезден ден - 
+звезден ден е в последната 60<sup>-я</sup> година. При високосния звезден ден - 
 тя е високосна, а при невисокосния, не е. <br/>
 На всеки от 12 годишните периоди е присвоен по един елемент и съответните му цвят и посока. Петте елемента са: 
 <br/><br/>
@@ -2689,7 +2630,7 @@
 </table>
 <br/>
 <br/>
-<h4><a name="420g">Четиристотин и двайсет годишен период (звездна седмица)</a></h4>
+<h4><a name="420g">Четыреста двадцатилетний период (звёздная неделя)</a></h4>
 Като групираме 7 звездни дена (всеки от по 60 земни години) получаваме един период от 420 години, който наричаме звездна седмица.
 Във всяка седмица - първият, третият и петият звезден ден са невисокосни, а втори, четвърти и шести са високосни.
 Седмият звезден ден по принцип е също високосен, но при нужда от допълнителна корекция на календара се заменя с невисокосен.
@@ -2972,7 +2913,7 @@
 Обратно, невисокосната звездна седмица завършва на невисокосен звезден ден, което от своя страна означава, че 60 годишният звезден ден завършва на невисокосна година. 
 <br/>
 <br/>
-<h4><a name="1680g">Звезден месец</a></h4>
+<h4><a name="1680g">Звёздный месяц</a></h4>
 Подобно на земните седмици, всеки четири звездни седмици са групирани в един звезден месец. Така един звезден месец се равнява на 1 680 земни 
 години. Звездният месец също може да е &#xab;високосен&#xbb; или &#xab;невисокосен&#xbb;. Ето каква е неговата структура в двата случая.
 <br/>
@@ -3306,7 +3247,7 @@
 </table>
 <br/>
 <br/>
-<h4><a name="20160g">Звездна година</a></h4>
+<h4><a name="20160g">Звёздный год</a></h4>
 Дванайсет звездни месеца образуват една така наречена звездна година. Звездната година се състои от точно <nobr>20 160</nobr> земни години.
 Месец шести от звездната година е винаги невисокосен. Останалите звездни месеци без последния са винаги високосни. Последния звезден месец е по принцип високосен но може да бъде невисокосен ако е нужна допълнителна корекция на календара. Кога се случва това виж в описанието на звездна епоха.
 
@@ -4543,7 +4484,7 @@
 <nobr>7 363 283</nobr> (седем милиона, триста шейсет и три хиляди, двеста осемдесет и три) земни дена, а в рамките на една невисокосна звездна година винаги има точно <nobr>7 363 282</nobr> земни дена. 
 <br/>
 <br/>
-<h4><a name="80640g">Период от четири звездни години</a></h4>
+<h4><a name="80640g">Период из четырёх звёздных лет</a></h4>
 Звездните години подобно на земните години са групирани в четворки. По принцип само втората звездна година е невисокосна, а останалите - първа, трета и четвърта са високосни. При нужда от корекция на календара обаче, и четирите години са високосни. 
 Кога се случва това вижте в раздела за звездна епоха.
 Всяка четворка от звездни години се състои точно от <nobr>80 640</nobr> земни години. <br/>
@@ -4741,7 +4682,7 @@
 Всички периоди от по 4 звездни години са невисокосни (което означава че втора звездна година е невисокосна, а първа, трета и четвърта звездни 
 години са високосни), <br/>
 освен<br/>
-63<sup>-тия</sup> период от 4 звездни години.
+63<sup>-го</sup> период от 4 звездни години.
 Той е високосен, което означава, че при него и 4<sup>-те</sup> звездни години са високосни.<br/><br/>
 Тоест звездна година с номер 250 е високосна.<br/><br/>
 Звездната епоха се състои от <nobr>10 080 000</nobr> (десет милиона и осемдесет хиляди) земни години или точно <nobr>3 681 641 376</nobr> (три милиарда, шестстотин осемдесет и един милиона, шестстотин четирсет и една хиляди, триста седемдесет и шест) земни дена.
